@@ -1,0 +1,1742 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parattu Group | Gravity, Cosmology and Quantum Information | IIT Mandi</title>
+<meta name="description" content="Research group of Dr. Krishnamohan Parattu at the School of Physical Sciences, IIT Mandi: null boundaries, Lanczos–Lovelock gravity and quantum information in cosmology.">
+<link rel="canonical" href="https://krishnamohan-parattuweb.netlify.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Parattu Group, IIT Mandi">
+<meta property="og:title" content="Parattu Group | Gravity, Cosmology and Quantum Information | IIT Mandi">
+<meta property="og:description" content="Research group of Dr. Krishnamohan Parattu at the School of Physical Sciences, IIT Mandi: null boundaries, Lanczos–Lovelock gravity and quantum information in cosmology.">
+<meta property="og:url" content="https://krishnamohan-parattuweb.netlify.app/">
+<meta property="og:image" content="https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQYXJhdHR1IEdyb3VwIGVtYmxlbSI+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiM0NjBBMTkiIHN0cm9rZT0iI0M5QTIyNyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzlBMjI3IiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjEiLz4KICA8cGF0aCBkPSJNMTggMTggTDQ2IDQ2IE00NiAxOCBMMTggNDYiIHN0cm9rZT0iI0M5QTIyNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xOCAxOCBINDYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8cGF0aCBkPSJNMTggNDYgSDQ2IiBzdHJva2U9IiNGMDlDQjEiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMy4yIiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Krishnamohan Parattu", "honorificPrefix": "Dr.", "jobTitle": "Assistant Professor", "email": "mailto:krishna@iitmandi.ac.in", "url": "https://krishnamohan-parattuweb.netlify.app/group-leader.html", "image": "https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg", "worksFor": {"@type": "Organization", "name": "School of Physical Sciences, Indian Institute of Technology Mandi", "url": "https://sps.iitmandi.ac.in"}, "alumniOf": [{"@type": "Organization", "name": "Inter-University Centre for Astronomy and Astrophysics"}, {"@type": "Organization", "name": "Indian Institute of Technology Bombay"}], "knowsAbout": ["General relativity", "Null boundaries", "Lanczos-Lovelock gravity", "Quantum information in cosmology"], "sameAs": ["https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ", "https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr"]}</script>
+<style>
+/* =========================================================
+   Parattu Group, School of Physical Sciences, IIT Mandi
+   Main stylesheet
+   ========================================================= */
+
+:root {
+  --navy: #460A19;
+  --navy-2: #5E1124;
+  --navy-3: #7A1B33;
+  --gold: #C9A227;
+  --gold-pale: #F7EFD6;
+  --maroon: #17615B;
+  --text: #341F24;
+  --muted: #6E5158;
+  --line: #E4D9DC;
+  --panel: #F8F3F4;
+  --white: #FFFFFF;
+  --link: #9C1839;
+
+  --serif: "Merriweather", Georgia, "Times New Roman", serif;
+  --sans: "Source Sans 3", "Segoe UI", Roboto, Arial, sans-serif;
+
+  --wrap: 1160px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 20px; }
+body {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--text);
+  background: var(--white);
+}
+img { max-width: 100%; display: block; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:hover { color: var(--maroon); }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+h1, h2, h3, h4 { font-family: var(--serif); color: var(--navy); line-height: 1.3; }
+.wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 22px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+.skip { position: absolute; left: -9999px; top: 6px; z-index: 999; background: var(--gold); color: #000; padding: 8px 12px; }
+.skip:focus { left: 6px; }
+
+/* ---------- utility bar ---------- */
+.utility { background: var(--white); border-bottom: 1px solid var(--line); font-size: 14px; }
+.utility .wrap { display: flex; justify-content: space-between; align-items: center; min-height: 36px; gap: 12px; }
+.utility a { color: var(--muted); text-decoration: none; }
+.utility a:hover { color: var(--navy); text-decoration: underline; }
+.utility .left { color: var(--muted); }
+.utility .right { display: flex; gap: 18px; }
+@media (max-width: 760px) { .utility .right { display: none; } }
+
+/* ---------- masthead ---------- */
+.masthead { background: var(--navy); color: #fff; border-top: 4px solid var(--gold); }
+.masthead .wrap { display: flex; align-items: center; gap: 20px; min-height: 96px; }
+.brand { display: flex; align-items: center; gap: 16px; color: #fff; text-decoration: none; margin-right: auto; }
+.brand:hover { color: #fff; }
+.brand img { width: 58px; height: 58px; }
+.brand .name { font-family: var(--serif); font-size: 26px; font-weight: 700; line-height: 1.15; display: block; }
+.brand .tag { font-size: 15px; color: #E0BFC7; display: block; margin-top: 2px; }
+.search-open {
+  display: flex; align-items: center; gap: 10px; background: var(--navy-2); color: #F0DCE1;
+  border: 1px solid var(--navy-3); padding: 9px 14px; font: 15px var(--sans); cursor: pointer; min-width: 220px;
+}
+.search-open:hover { border-color: var(--gold); }
+.search-open kbd { margin-left: auto; font: 12px var(--sans); border: 1px solid #92485B; padding: 0 6px; color: #E0BFC7; }
+.menu-toggle { display: none; background: none; border: 1px solid #92485B; color: #fff; padding: 8px 12px; font: 600 15px var(--sans); cursor: pointer; }
+@media (max-width: 760px) {
+  .masthead .wrap { min-height: 76px; }
+  .brand img { width: 44px; height: 44px; }
+  .brand .name { font-size: 20px; }
+  .brand .tag { display: none; }
+  .search-open { min-width: 0; padding: 8px 10px; }
+  .search-open span, .search-open kbd { display: none; }
+  .menu-toggle { display: block; }
+}
+
+/* ---------- main navigation ---------- */
+.mainnav { background: var(--navy-2); }
+.mainnav ul { list-style: none; margin: 0; padding: 0; display: flex; }
+.mainnav li { position: relative; }
+.mainnav a, .mainnav .sub-toggle {
+  display: block; padding: 13px 18px; color: #F4E7EA; text-decoration: none;
+  font: 600 15.5px var(--sans); background: none; border: 0; cursor: pointer;
+  border-bottom: 3px solid transparent;
+}
+.mainnav a:hover, .mainnav .sub-toggle:hover, .mainnav li:focus-within > .sub-toggle { background: var(--navy-3); color: #fff; }
+.mainnav a[aria-current="page"], .mainnav .sub-toggle.current { border-bottom-color: var(--gold); color: #fff; }
+.mainnav .sub-toggle::after { content: " \25BE"; font-size: 12px; }
+.mainnav .submenu { display: none; position: absolute; top: 100%; left: 0; min-width: 220px; background: var(--white); border: 1px solid var(--line); border-top: 3px solid var(--gold); box-shadow: 0 8px 20px rgba(70,10,25,.15); z-index: 50; }
+.mainnav li:hover > .submenu, .mainnav li:focus-within > .submenu, .mainnav li.open > .submenu { display: block; }
+.mainnav .submenu a { color: var(--text); border: 0; padding: 10px 16px; font-weight: 500; }
+.mainnav .submenu a:hover { background: var(--panel); color: var(--navy); }
+.mainnav .submenu a[aria-current="page"] { color: var(--maroon); font-weight: 700; }
+.mainnav .cv-link { margin-left: auto; }
+.mainnav .cv-link a { background: var(--gold); color: var(--navy); }
+.mainnav .cv-link a:hover { background: #DDB83A; color: var(--navy); }
+@media (max-width: 760px) {
+  .mainnav { display: none; }
+  .mainnav.open { display: block; }
+  .mainnav ul { flex-direction: column; padding: 6px 0; }
+  .mainnav .submenu { position: static; display: block; border: 0; box-shadow: none; background: var(--navy-2); }
+  .mainnav .submenu a { color: #E6C9D0; padding-left: 36px; }
+  .mainnav .sub-toggle::after { content: ""; }
+  .mainnav .cv-link { margin-left: 0; }
+}
+
+/* ---------- page heading band ---------- */
+.pagehead { background: var(--panel); border-bottom: 1px solid var(--line); }
+.pagehead .wrap { padding-top: 26px; padding-bottom: 26px; }
+.crumbs { font-size: 14.5px; color: var(--muted); margin: 0 0 6px; }
+.crumbs a { color: var(--muted); }
+.pagehead h1 { margin: 0; font-size: clamp(28px, 3.6vw, 38px); }
+.pagehead p.intro { margin: 8px 0 0; color: var(--muted); max-width: 70ch; }
+
+/* ---------- layout ---------- */
+.layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 48px; padding-top: 40px; padding-bottom: 60px; }
+.layout.wide { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 960px) { .layout { grid-template-columns: minmax(0, 1fr); gap: 30px; } }
+
+.content h2 { font-size: 25px; margin: 42px 0 14px; padding-bottom: 8px; border-bottom: 2px solid var(--navy); position: relative; }
+.content h2::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 64px; height: 2px; background: var(--gold); }
+.content h2:first-child { margin-top: 0; }
+.content h3 { font-size: 19px; margin: 26px 0 8px; }
+.content p { max-width: 72ch; }
+
+/* sidebar */
+.sidebar > * + * { margin-top: 26px; }
+.side-box { border: 1px solid var(--line); background: var(--white); }
+.side-box h3 { margin: 0; font-size: 16px; background: var(--navy); color: #fff; padding: 10px 16px; font-family: var(--sans); font-weight: 700; letter-spacing: .01em; }
+.side-box .inner { padding: 14px 16px; font-size: 15.5px; }
+.side-box ul { list-style: none; margin: 0; padding: 0; }
+.side-box li + li { border-top: 1px solid var(--line); }
+.side-box li a { display: block; padding: 8px 0; text-decoration: none; }
+.side-box li a:hover { text-decoration: underline; }
+.side-box address { font-style: normal; }
+.side-leader img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--navy-2); }
+.side-leader .who { padding: 14px 16px; }
+.side-leader .who strong { font-family: var(--serif); color: var(--navy); font-size: 17px; display: block; }
+.side-leader .who span { color: var(--muted); font-size: 15px; }
+.toc a.active { color: var(--maroon); font-weight: 700; }
+
+/* buttons */
+.btn { display: inline-block; padding: 10px 18px; font: 700 15px var(--sans); text-decoration: none; border: 2px solid var(--navy); color: var(--navy); background: var(--white); cursor: pointer; }
+.btn:hover { background: var(--navy); color: #fff; }
+.btn.gold { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+.btn.gold:hover { background: #DDB83A; border-color: #DDB83A; color: var(--navy); }
+.btn.light { border-color: #fff; color: #fff; background: transparent; }
+.btn.light:hover { background: #fff; color: var(--navy); }
+.btn-row { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* ---------- home banner ---------- */
+.banner { position: relative; background: var(--navy); color: #fff; overflow: hidden; min-height: 440px; }
+.banner canvas { position: absolute; inset: 0; width: 100%; height: 100%; cursor: crosshair; }
+.banner .wrap { position: relative; padding-top: 70px; padding-bottom: 70px; pointer-events: none; }
+.banner .wrap a, .banner .wrap button { pointer-events: auto; }
+.banner .kicker { color: var(--gold); font-weight: 600; font-size: 16px; margin: 0 0 10px; }
+.banner h1 { color: #fff; font-size: clamp(34px, 5vw, 56px); margin: 0 0 18px; max-width: 16ch; font-weight: 700; }
+.banner p.lead { font-size: 19px; color: #ECD3D9; max-width: 52ch; margin: 0 0 28px; }
+.banner .note { margin-top: 30px; font-size: 14px; color: #C28F9C; }
+@media (max-width: 760px) { .banner { min-height: 0; } .banner .note { display: none; } }
+
+.notice { background: var(--gold-pale); border-bottom: 1px solid #E8D9A6; }
+.notice .wrap { padding-top: 12px; padding-bottom: 12px; font-size: 16px; }
+.notice strong { color: var(--maroon); }
+
+/* home: themes list */
+.themes { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.themes li { display: grid; grid-template-columns: 56px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.themes svg { width: 48px; height: 48px; }
+.themes h3 { margin: 0 0 4px; font-size: 18px; }
+.themes h3 a { color: var(--navy); text-decoration: none; }
+.themes h3 a:hover { color: var(--maroon); text-decoration: underline; }
+.themes p { margin: 0; color: var(--muted); }
+
+/* ---------- profile (group leader) ---------- */
+.profile { display: grid; grid-template-columns: 250px 1fr; gap: 32px; padding: 26px; border: 1px solid var(--line); border-top: 4px solid var(--navy); background: var(--white); }
+.profile img.photo { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: var(--navy-2); }
+.profile .ph { width: 100%; aspect-ratio: 4 / 5; display: grid; place-items: center; background: var(--navy-2); color: var(--gold); font: 700 54px var(--serif); }
+.profile h2 { margin: 0; font-size: 28px; border: 0; padding: 0; }
+.profile h2::after { display: none; }
+.profile .title { font-size: 18px; color: var(--maroon); font-weight: 600; margin: 4px 0 14px; }
+.profile address { font-style: normal; color: var(--text); }
+.profile dl { display: grid; grid-template-columns: 90px 1fr; gap: 4px 12px; margin: 16px 0; }
+.profile dt { font-weight: 700; color: var(--muted); }
+.profile dd { margin: 0; }
+.copy { font: 600 13px var(--sans); border: 1px solid var(--line); background: var(--panel); color: var(--muted); padding: 1px 8px; cursor: pointer; margin-left: 6px; }
+.copy:hover { color: var(--navy); border-color: var(--muted); }
+.idlinks { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+.idlinks a { font-size: 14.5px; font-weight: 600; text-decoration: none; border: 1px solid var(--line); padding: 5px 12px; color: var(--navy); background: var(--panel); }
+.idlinks a:hover { border-color: var(--navy); }
+@media (max-width: 700px) { .profile { grid-template-columns: 1fr; } .profile .photo-wrap { max-width: 230px; } }
+
+/* tables (experience, education) */
+table.cvtable { width: 100%; border-collapse: collapse; font-size: 16.5px; }
+.cvtable th, .cvtable td { text-align: left; vertical-align: top; padding: 11px 12px; border-bottom: 1px solid var(--line); }
+.cvtable thead th { background: var(--navy); color: #fff; font-weight: 700; font-size: 15px; }
+.cvtable tbody tr:nth-child(even) { background: var(--panel); }
+.cvtable td.yr { white-space: nowrap; width: 120px; color: var(--muted); font-weight: 600; }
+.cvtable td small { display: block; color: var(--muted); font-size: 14.5px; }
+.cvtable tr.current td.yr { color: var(--maroon); }
+@media (max-width: 600px) {
+  .cvtable thead { display: none; }
+  .cvtable tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .cvtable td { display: block; border: 0; padding: 2px 10px; }
+}
+
+/* honours list */
+.honours { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 36px; }
+.honours li { break-inside: avoid; padding: 10px 0 10px 18px; border-bottom: 1px dotted var(--line); position: relative; }
+.honours li::before { content: ""; position: absolute; left: 0; top: 19px; width: 7px; height: 7px; background: var(--gold); }
+.honours li.star::before { background: var(--maroon); }
+.honours strong { color: var(--navy); }
+.honours span { display: block; color: var(--muted); font-size: 15px; }
+@media (max-width: 700px) { .honours { columns: 1; } }
+
+/* ---------- research page ---------- */
+.thread { display: grid; grid-template-columns: 70px 1fr; gap: 20px; padding: 22px 0; border-bottom: 1px solid var(--line); }
+.thread svg { width: 62px; height: 62px; }
+.thread h3 { margin: 0 0 6px; font-size: 21px; }
+.thread ul.related { margin: 10px 0 0; padding-left: 18px; font-size: 15.5px; }
+.equation-box { margin: 28px 0; border-left: 4px solid var(--gold); background: var(--panel); padding: 20px 24px; }
+.equation-box .eq { overflow-x: auto; font-size: 1.1em; padding: 6px 0; }
+.equation-box p { margin: 6px 0 0; font-size: 15.5px; color: var(--muted); }
+
+.explorer { margin-top: 18px; border: 1px solid var(--line); display: grid; grid-template-columns: minmax(0, 1fr); }
+.explorer .readout { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 28px; }
+.explorer .readout > h3, .explorer .readout > .coords, .explorer .readout > #penroseNote { grid-column: 1; }
+.explorer .readout > .legend, .explorer .readout > p:last-child { grid-column: 2; }
+.explorer .readout > .legend { grid-row: 1 / span 3; margin: 0; }
+@media (max-width: 700px) { .explorer .readout { grid-template-columns: 1fr; } .explorer .readout > * { grid-column: 1 !important; grid-row: auto !important; } }
+.explorer canvas { width: 100%; height: 520px; display: block; background: #510C1D; cursor: grab; touch-action: none; }
+.explorer canvas:active { cursor: grabbing; }
+.explorer .readout { padding: 22px; background: var(--white); }
+.explorer .readout h3 { margin-top: 0; }
+.explorer .coords { font: 600 17px var(--serif); color: var(--navy); background: var(--panel); padding: 10px 14px; margin: 12px 0; }
+.explorer .legend { list-style: none; padding: 0; margin: 10px 0 0; font-size: 15px; }
+.explorer .legend li { display: flex; gap: 10px; align-items: center; margin: 5px 0; }
+.explorer .legend i { width: 22px; height: 4px; display: inline-block; }
+@media (max-width: 860px) { .explorer canvas { height: 440px; } }
+
+/* ---------- publications ---------- */
+.pubtools { display: flex; flex-wrap: wrap; gap: 10px; padding: 14px; background: var(--panel); border: 1px solid var(--line); margin-bottom: 8px; }
+.pubtools input, .pubtools select { font: 16px var(--sans); padding: 9px 12px; border: 1px solid #CEB8BD; background: #fff; color: var(--text); }
+.pubtools input { flex: 1 1 260px; }
+.pubcount { font-size: 15px; color: var(--muted); margin: 10px 0; }
+ol.pubs { margin: 0; padding: 0; list-style: none; }
+.pub { display: grid; grid-template-columns: 52px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.pub .num { font: 700 15px var(--sans); color: #fff; background: var(--navy); width: 40px; height: 40px; display: grid; place-items: center; }
+.pub .ptitle { font-family: var(--serif); font-size: 18px; color: var(--navy); font-weight: 700; margin: 0; line-height: 1.4; }
+.pub .authors { margin: 4px 0 0; }
+.pub .authors b { color: var(--maroon); }
+.pub .journal { margin: 2px 0 0; color: var(--muted); font-style: italic; }
+.pub .tag { display: inline-block; font: 700 12.5px var(--sans); background: var(--maroon); color: #fff; padding: 2px 8px; margin-left: 6px; vertical-align: 2px; font-style: normal; }
+.pub .plinks { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+.pub .plinks a, .pub .plinks button { font: 600 13.5px var(--sans); border: 1px solid var(--line); background: #fff; color: var(--link); padding: 3px 10px; text-decoration: none; cursor: pointer; }
+.pub .plinks a:hover, .pub .plinks button:hover { border-color: var(--navy); color: var(--navy); }
+.pub[hidden] { display: none; }
+.nomatch { padding: 22px; border: 1px dashed var(--line); color: var(--muted); text-align: center; }
+mark { background: var(--gold-pale); color: inherit; }
+
+/* ---------- members ---------- */
+.people { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 22px; margin-top: 12px; }
+.person { text-align: center; }
+.person .pic { width: 150px; height: 150px; margin: 0 auto 12px; border-radius: 50%; overflow: hidden; border: 4px solid var(--panel); outline: 1px solid var(--line); background: var(--navy-2); color: var(--gold); display: grid; place-items: center; font: 700 40px var(--serif); }
+.person .pic img { width: 100%; height: 100%; object-fit: cover; }
+.person strong { font-family: var(--serif); color: var(--navy); font-size: 17px; display: block; }
+.person span { color: var(--muted); font-size: 15px; display: block; }
+.person em { display: block; font-size: 14.5px; margin-top: 4px; color: var(--text); }
+ol.steps { padding-left: 22px; }
+ol.steps li { margin: 6px 0; }
+
+/* ---------- contact ---------- */
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+.map { width: 100%; height: 300px; border: 1px solid var(--line); }
+form.msg { display: grid; gap: 14px; }
+form.msg label { font-weight: 700; font-size: 15px; display: grid; gap: 4px; }
+form.msg input, form.msg textarea, form.msg select { font: 16px var(--sans); padding: 10px 12px; border: 1px solid #CEB8BD; color: var(--text); background: #fff; }
+form.msg textarea { min-height: 150px; resize: vertical; }
+.form-error { color: #B42318; margin: 0; min-height: 1.2em; font-size: 15px; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* ---------- footer ---------- */
+footer.site { background: var(--navy); color: #E2C3CB; font-size: 15.5px; margin-top: 20px; }
+footer.site .cols { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 36px; padding-top: 40px; padding-bottom: 30px; }
+footer.site h4 { color: #fff; font-family: var(--sans); font-size: 16px; margin: 0 0 12px; padding-bottom: 8px; border-bottom: 2px solid var(--gold); display: inline-block; }
+footer.site a { color: #F2E1E5; text-decoration: none; }
+footer.site a:hover { color: var(--gold); text-decoration: underline; }
+footer.site ul { list-style: none; margin: 0; padding: 0; }
+footer.site li { margin: 5px 0; }
+footer.site address { font-style: normal; }
+footer.site .bottom { border-top: 1px solid var(--navy-3); }
+footer.site .bottom .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; padding-top: 14px; padding-bottom: 14px; font-size: 14px; color: #C3939F; }
+@media (max-width: 760px) { footer.site .cols { grid-template-columns: 1fr; gap: 24px; } }
+
+/* ---------- search dialog ---------- */
+dialog.search { border: 0; padding: 0; width: min(640px, 94vw); border-top: 4px solid var(--gold); box-shadow: 0 30px 70px rgba(0,0,0,.35); }
+dialog.search::backdrop { background: rgba(70, 10, 25, .6); }
+.search-head { display: flex; gap: 10px; align-items: center; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.search-head input { flex: 1; font: 19px var(--sans); border: 0; outline: none; color: var(--text); }
+.search-results { list-style: none; margin: 0; padding: 6px; max-height: 60vh; overflow: auto; }
+.search-results a { display: block; padding: 10px 12px; text-decoration: none; color: var(--text); }
+.search-results a small { display: block; color: var(--muted); }
+.search-results a:hover, .search-results a[aria-selected="true"] { background: var(--panel); border-left: 3px solid var(--gold); }
+.search-foot { font-size: 13px; color: var(--muted); padding: 8px 16px; border-top: 1px solid var(--line); }
+dialog.bib { border: 0; padding: 0; width: min(680px, 94vw); border-top: 4px solid var(--navy); }
+dialog.bib::backdrop { background: rgba(70, 10, 25, .6); }
+dialog.bib .bar { display: flex; justify-content: space-between; align-items: center; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+dialog.bib h3 { margin: 0; }
+dialog.bib pre { margin: 0; padding: 16px; background: var(--panel); font: 13.5px/1.5 Consolas, Menlo, monospace; overflow: auto; }
+
+/* toast + back to top */
+.toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); background: var(--navy); color: #fff; padding: 10px 18px; font-weight: 600; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 400; }
+.toast.show { opacity: 1; }
+.to-top { position: fixed; right: 18px; bottom: 18px; width: 44px; height: 44px; background: var(--navy); color: #fff; border: 2px solid var(--gold); font-size: 20px; cursor: pointer; display: none; z-index: 90; }
+.to-top.show { display: block; }
+
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+@media print {
+  .utility, .masthead, .mainnav, footer.site, .sidebar, .to-top, .notice, .pubtools, .plinks { display: none !important; }
+  .layout { display: block; padding: 0; }
+  a { color: inherit; text-decoration: none; }
+}
+
+/* photo placeholders (shown only when a photo file is missing) */
+.ph { width: 100%; aspect-ratio: 4 / 5; display: grid; place-items: center; background: var(--navy-2); color: var(--gold); font: 700 54px var(--serif); }
+.pic-ph { width: 100%; height: 100%; display: grid; place-items: center; color: var(--gold); font: 700 40px var(--serif); }
+.person .pic img { object-position: 50% 28%; }
+.side-leader img, .profile img { object-position: 50% 30%; }
+
+/* ---- single-file additions ---- */
+.route[hidden] { display: none !important; }
+body.cv-mode { background: #F0E6E9; }
+body.cv-mode .utility, body.cv-mode .masthead, body.cv-mode .mainnav, body.cv-mode footer.site, body.cv-mode .to-top { display: none !important; }
+
+.cvpage { font-size: 15.5px; line-height: 1.55; --navy:#460A19; --gold:#C9A227; --maroon:#17615B; --text:#341F24; --muted:#6E5158; --line:#E4D9DC; }
+.cv-toolbar { position: sticky; top: 0; z-index: 10; background: var(--navy); border-bottom: 3px solid var(--gold); }
+.cv-toolbar .in { max-width: 860px; margin: 0 auto; padding: 10px 18px; display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+.cv-toolbar .title { color: #fff; font-weight: 700; margin-right: auto; }
+.cv-toolbar a, .cv-toolbar button { font: 700 14.5px "Source Sans 3", Arial, sans-serif; padding: 8px 14px; border: 2px solid #fff; color: #fff; background: transparent; text-decoration: none; cursor: pointer; }
+.cv-toolbar a:hover, .cv-toolbar button:hover { background: #fff; color: var(--navy); }
+.cv-toolbar .primary { background: var(--gold); border-color: var(--gold); color: var(--navy); }
+.cv-toolbar .primary:hover { background: #DDB83A; border-color: #DDB83A; }
+
+.sheet { max-width: 860px; margin: 28px auto 60px; background: #fff; padding: 56px 64px; box-shadow: 0 2px 6px rgba(70,10,25,.08), 0 18px 40px rgba(70,10,25,.12); }
+@media (max-width: 700px) { .sheet { margin: 0; padding: 28px 20px; } }
+
+.cv-head { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end; padding-bottom: 18px; border-bottom: 3px solid var(--navy); }
+.cv-head h1 { font-family: "Merriweather", Georgia, serif; color: var(--navy); font-size: 32px; margin: 0; line-height: 1.15; }
+.cv-head .pos { color: var(--maroon); font-weight: 700; font-size: 17px; margin: 6px 0 0; }
+.cv-head .contact { text-align: right; font-size: 14.5px; color: var(--muted); }
+.cv-head .contact a { color: var(--text); }
+@media (max-width: 700px) { .cv-head { grid-template-columns: 1fr; } .cv-head .contact { text-align: left; } }
+
+.cv-sec { margin-top: 26px; }
+.cv-sec h2 { font-family: "Merriweather", Georgia, serif; font-size: 17px; color: var(--navy); margin: 0 0 10px; padding-bottom: 5px; border-bottom: 1px solid var(--line); position: relative; }
+.cv-sec h2::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 48px; height: 2px; background: var(--gold); }
+.row { display: grid; grid-template-columns: 110px 1fr; gap: 16px; padding: 5px 0; }
+.row .when { color: var(--muted); font-weight: 700; white-space: nowrap; }
+.row strong { color: var(--text); }
+.row .sub { color: var(--muted); }
+@media (max-width: 560px) { .row { grid-template-columns: 1fr; gap: 0; } }
+
+ol.cv-pubs { margin: 0; padding-left: 22px; }
+ol.cv-pubs li { margin: 0 0 9px; padding-left: 4px; }
+ol.cv-pubs b { color: var(--maroon); }
+ol.cv-pubs .t { font-style: italic; }
+ul.plain { margin: 0; padding-left: 20px; }
+ul.plain li { margin: 3px 0; }
+.cv-foot { margin-top: 34px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 13px; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
+
+
+@media print {
+  body.cv-mode { background: #fff; font-size: 10.5pt; }
+  .cv-toolbar { display: none; }
+  .sheet { margin: 0; padding: 0; box-shadow: none; max-width: none; }
+  .cv-sec { break-inside: auto; }
+  .row, ol.cv-pubs li { break-inside: avoid; }
+  a { color: inherit; text-decoration: none; }
+}
+
+@media print { body.cv-mode .cvpage .sheet { margin:0; padding:0; box-shadow:none; } }
+@page { size: A4; margin: 16mm 15mm; }
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<div class="utility">
+  <div class="wrap">
+    <span class="left"><a href="https://iitmandi.ac.in" target="_blank" rel="noopener">Indian Institute of Technology Mandi</a> &nbsp;|&nbsp; <a href="https://sps.iitmandi.ac.in" target="_blank" rel="noopener">School of Physical Sciences</a></span>
+    <span class="right">
+      <a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a>
+      <a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+    </span>
+  </div>
+</div>
+
+<header class="masthead">
+  <div class="wrap">
+    <a class="brand" href="#/">
+      <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJQYXJhdHR1IEdyb3VwIGVtYmxlbSI+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiM0NjBBMTkiIHN0cm9rZT0iI0M5QTIyNyIgc3Ryb2tlLXdpZHRoPSIyLjUiLz4KICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIyNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjQzlBMjI3IiBzdHJva2Utb3BhY2l0eT0iLjM1IiBzdHJva2Utd2lkdGg9IjEiLz4KICA8cGF0aCBkPSJNMTggMTggTDQ2IDQ2IE00NiAxOCBMMTggNDYiIHN0cm9rZT0iI0M5QTIyNyIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0xOCAxOCBINDYiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLW9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICA8cGF0aCBkPSJNMTggNDYgSDQ2IiBzdHJva2U9IiNGMDlDQjEiIHN0cm9rZS1vcGFjaXR5PSIuNTUiIHN0cm9rZS13aWR0aD0iMS42Ii8+CiAgPGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMy4yIiBmaWxsPSIjRkZGRkZGIi8+Cjwvc3ZnPgo=" alt="">
+      <span><span class="name">Parattu Group</span><span class="tag">Gravity, Cosmology and Quantum Information</span></span>
+    </a>
+    <button class="search-open" aria-label="Search this website"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search the site</span><kbd>/</kbd></button>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mainnav">Menu</button>
+  </div>
+</header>
+<nav class="mainnav" id="mainnav" aria-label="Main">
+  <div class="wrap"><ul><li><a href="#/">Home</a></li><li><a href="#/research">Research</a></li><li><button class="sub-toggle" aria-expanded="false">People</button><div class="submenu"><a href="#/group-leader">Group Leader</a><a href="#/members">Group Members</a></div></li><li><a href="#/publications">Publications</a></li><li><a href="#/contact">Contact</a></li><li class="cv-link"><a href="#/cv">Curriculum Vitae</a></li></ul></div>
+</nav>
+
+<div id="main">
+<div class="route" data-route="home" data-title="Parattu Group | Gravity, Cosmology and Quantum Information | IIT Mandi" hidden>
+<section class="banner" aria-label="Introduction">
+  <canvas id="spacetime" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <p class="kicker">Research group at the School of Physical Sciences, IIT Mandi</p>
+    <h1>Gravity at the edge of spacetime</h1>
+    <p class="lead">We study the action principles of gravity on null surfaces, higher-dimensional Lanczos–Lovelock gravity, and what quantum information can tell us about the early universe.</p>
+    <div class="btn-row"><a class="btn gold" href="#/research">Our research</a><a class="btn light" href="#/group-leader">Meet the group leader</a></div>
+    <p class="note">The background is a spacetime diagram: time runs up, light moves on 45&deg; lines. Move the pointer to see a light cone and click to send out light.</p>
+  </div>
+</section>
+<div class="notice"><div class="wrap"><strong>Openings:</strong> the group welcomes enquiries from prospective Ph.D. and M.Sc. students. See <a href="#/members/join">how to join</a>.</div></div>
+
+<div class="wrap layout">
+  <main class="content">
+    <h2>About the group</h2>
+    <p>The Parattu Group is part of the School of Physical Sciences at the Indian Institute of Technology Mandi. It is led by Dr. Krishnamohan Parattu, who joined IIT Mandi in 2023 after a Ph.D. at IUCAA, Pune, and postdoctoral positions in India, Canada, Mexico and Chile.</p>
+    <p>Our work is largely mathematical physics. A recurring question is what happens to the laws of gravity at null surfaces, the boundaries traced out by light, where black-hole horizons live. We also apply quantum information theory to cosmology.</p>
+
+    <h2>Research themes</h2>
+    <ul class="themes"><li><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M8 54 54 8" stroke="#C9A227" stroke-width="2.4"/><path d="M8 38 38 8M24 54 54 24" stroke="#C9A227" stroke-opacity=".45" stroke-width="1.6"/></svg><div><h3><a href="#/research/null">Null boundaries and gravitational actions</a></h3><p>For the variational principle of general relativity to be well posed, the action needs a boundary term.</p></div></li><li><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><ellipse cx="31" cy="31" rx="22" ry="9" fill="none" stroke="#C9A227" stroke-width="2"/><ellipse cx="31" cy="31" rx="9" ry="22" fill="none" stroke="#C9A227" stroke-opacity=".5" stroke-width="1.6"/><circle cx="31" cy="31" r="3.4" fill="#fff"/></svg><div><h3><a href="#/research/lovelock">Lanczos–Lovelock gravity</a></h3><p>Lanczos–Lovelock theories are the natural generalisations of Einstein&#x27;s theory to higher dimensions: their field equations stay second order in derivatives of the metric.</p></div></li><li><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M31 56C17 44 11 26 10 6M31 56C45 44 51 26 52 6" fill="none" stroke="#C9A227" stroke-width="2"/><path d="M13 18h36M18 34h26M24 46h14" stroke="#F09CB1" stroke-opacity=".6" stroke-width="1.4"/></svg><div><h3><a href="#/research/cosmo">Quantum information in cosmology</a></h3><p>The large-scale structure of the universe began as quantum fluctuations during inflation.</p></div></li><li><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M10 54 31 33 52 54M31 33V8" fill="none" stroke="#C9A227" stroke-width="2"/><circle cx="31" cy="33" r="3.6" fill="#fff"/></svg><div><h3><a href="#/research/particle">Foundations and particle physics</a></h3><p>Earlier work used small discrete symmetry groups to explain the observed pattern of neutrino mixing, and studied the transition from quantum to classical behaviour.</p></div></li></ul>
+
+    <h2>Recent publications</h2>
+    <ul style="list-style:none;padding:0;margin:0"><li style="margin:0 0 14px"><a href="https://arxiv.org/abs/2206.05760" target="_blank" rel="noopener"><strong>Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models</strong></a><br><span style="color:#6E5158">R. N. Raveendran, <b>K. Parattu</b>, L. Sriramkumar. <em>Gen. Rel. Grav.</em> 54, 91 (2022)</span></li><li style="margin:0 0 14px"><a href="https://arxiv.org/abs/1806.08823" target="_blank" rel="noopener"><strong>Null boundary terms for Lanczos–Lovelock gravity</strong></a><br><span style="color:#6E5158">S. Chakraborty, <b>K. Parattu</b>. <em>Gen. Rel. Grav.</em> 51, 23 (2019)</span></li><li style="margin:0 0 14px"><a href="https://arxiv.org/abs/1703.00624" target="_blank" rel="noopener"><strong>A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity</strong></a><br><span style="color:#6E5158">S. Chakraborty, <b>K. Parattu</b>, T. Padmanabhan. <em>Gen. Rel. Grav.</em> 49, 121 (2017)</span></li></ul>
+    <p><a class="btn" href="#/publications">All publications</a></p>
+  </main>
+  <aside class="sidebar">
+    <div class="side-box side-leader">
+  <h3>Group Leader</h3>
+  <img src="photos/krishnamohan-parattu.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg|https://sps.iitmandi.ac.in/images/faculty/Krishnamohan_Parattu.png" data-initials="KP" data-ph-class="ph" alt="Photograph of Krishnamohan Parattu" loading="lazy">
+  <div class="who"><strong>Dr. Krishnamohan Parattu</strong><span>Assistant Professor, SPS, IIT Mandi</span>
+  <p style="margin:10px 0 0;font-size:15px"><a href="#/group-leader">Profile</a> &nbsp;|&nbsp; <a href="#/cv">Curriculum Vitae</a></p></div>
+</div>
+    <div class="side-box"><h3>Quick links</h3><div class="inner"><ul>
+  <li><a href="#/cv">Curriculum Vitae (full)</a></li>
+  <li><a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar profile</a></li>
+  <li><a href="https://arxiv.org/search/?query=Parattu&searchtype=author" target="_blank" rel="noopener">Papers on arXiv</a></li>
+  <li><a href="https://inspirehep.net/authors?q=Parattu" target="_blank" rel="noopener">INSPIRE-HEP</a></li>
+  <li><a href="https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr" target="_blank" rel="noopener">Institute faculty page</a></li>
+</ul></div></div>
+    <div class="side-box"><h3>Contact</h3><div class="inner">
+  <address>Office A7-102, South Campus<br>School of Physical Sciences<br>IIT Mandi, Kamand 175005</address>
+  <p style="margin:8px 0 0"><a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a><br>School office: <a href="tel:+911905267812">01905-267812</a></p>
+</div></div>
+  </aside>
+</div>
+</div>
+<div class="route" data-route="research" data-title="Research | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a> &rsaquo; Research</p><h1>Research</h1><p class="intro">The group works where gravity, cosmology and quantum information meet. Four threads run through the work.</p></div></div>
+<div class="wrap layout">
+  <main class="content">
+    <h2>Research threads</h2>
+    <div class="thread" id="null"><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M8 54 54 8" stroke="#C9A227" stroke-width="2.4"/><path d="M8 38 38 8M24 54 54 24" stroke="#C9A227" stroke-opacity=".45" stroke-width="1.6"/></svg><div><h3>Null boundaries and gravitational actions</h3><p>For the variational principle of general relativity to be well posed, the action needs a boundary term. The Gibbons–Hawking–York term does this for timelike and spacelike boundaries but fails when the boundary is null, the kind of surface that light rays generate and that black-hole horizons are made of. This work finds the right boundary term for null surfaces and a single counter-term that works for every kind of boundary.</p>
+<ul class="related"><li><a href="https://arxiv.org/abs/1602.07546" target="_blank" rel="noopener">Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term</a> (2016)</li><li><a href="https://arxiv.org/abs/1501.01053" target="_blank" rel="noopener">A boundary term for the gravitational action with null boundaries</a> (2016)</li><li><a href="https://arxiv.org/abs/1505.05297" target="_blank" rel="noopener">Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity</a> (2015)</li><li><a href="https://arxiv.org/abs/1303.1535" target="_blank" rel="noopener">Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm</a> (2013)</li></ul>
+<p style="margin:8px 0 0;font-size:15px"><a href="#/publications?topic=null">See these papers on the publications page</a></p></div></div><div class="thread" id="lovelock"><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><ellipse cx="31" cy="31" rx="22" ry="9" fill="none" stroke="#C9A227" stroke-width="2"/><ellipse cx="31" cy="31" rx="9" ry="22" fill="none" stroke="#C9A227" stroke-opacity=".5" stroke-width="1.6"/><circle cx="31" cy="31" r="3.4" fill="#fff"/></svg><div><h3>Lanczos–Lovelock gravity</h3><p>Lanczos–Lovelock theories are the natural generalisations of Einstein&#x27;s theory to higher dimensions: their field equations stay second order in derivatives of the metric. The group studies their boundary terms, including on null surfaces, and how their structure connects with horizon thermodynamics and the emergent gravity paradigm.</p>
+<ul class="related"><li><a href="https://arxiv.org/abs/1806.08823" target="_blank" rel="noopener">Null boundary terms for Lanczos–Lovelock gravity</a> (2019)</li><li><a href="https://arxiv.org/abs/1703.00624" target="_blank" rel="noopener">A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity</a> (2017)</li></ul>
+<p style="margin:8px 0 0;font-size:15px"><a href="#/publications?topic=lovelock">See these papers on the publications page</a></p></div></div><div class="thread" id="cosmo"><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M31 56C17 44 11 26 10 6M31 56C45 44 51 26 52 6" fill="none" stroke="#C9A227" stroke-width="2"/><path d="M13 18h36M18 34h26M24 46h14" stroke="#F09CB1" stroke-opacity=".6" stroke-width="1.4"/></svg><div><h3>Quantum information in cosmology</h3><p>The large-scale structure of the universe began as quantum fluctuations during inflation. Tools from quantum information theory, such as entanglement, squeezing and decoherence, help describe how the quantum state of these perturbations evolves and how it came to look classical.</p>
+<ul class="related"><li><a href="https://arxiv.org/abs/2206.05760" target="_blank" rel="noopener">Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models</a> (2022)</li></ul>
+<p style="margin:8px 0 0;font-size:15px"><a href="#/publications?topic=cosmo">See these papers on the publications page</a></p></div></div><div class="thread" id="particle"><svg viewBox="0 0 62 62" aria-hidden="true"><rect width="62" height="62" fill="#460A19"/><path d="M10 54 31 33 52 54M31 33V8" fill="none" stroke="#C9A227" stroke-width="2"/><circle cx="31" cy="33" r="3.6" fill="#fff"/></svg><div><h3>Foundations and particle physics</h3><p>Earlier work used small discrete symmetry groups to explain the observed pattern of neutrino mixing, and studied the transition from quantum to classical behaviour.</p>
+<ul class="related"><li><a href="https://arxiv.org/abs/1012.2842" target="_blank" rel="noopener">Tribimaximal mixing from small groups</a> (2011)</li></ul>
+<p style="margin:8px 0 0;font-size:15px"><a href="#/publications?topic=particle">See these papers on the publications page</a></p></div></div>
+
+    <h2 id="null-term">The null boundary term</h2>
+    <p>For a region of spacetime whose boundary includes a null surface <em>N</em>, the action below gives a well-posed variational principle. Here &Theta; is the expansion of the null generators of the surface and &kappa; measures how far they are from being affinely parametrised.</p>
+    <div class="equation-box">
+      <div class="eq" data-tex="S=\frac{1}{16\pi G}\int_{\mathcal V} d^4x\,\sqrt{-g}\,R\;+\;\frac{1}{8\pi G}\int_{\mathcal N} d^3x\,\sqrt{q}\,\big(\Theta+\kappa\big)">S = (1/16&pi;G) &int; d&#8308;x &radic;&minus;g R + (1/8&pi;G) &int;<sub>N</sub> d&sup3;x &radic;q (&Theta; + &kappa;)</div>
+      <p>From K. Parattu, S. Chakraborty, B. R. Majhi and T. Padmanabhan, <a href="https://arxiv.org/abs/1501.01053" target="_blank" rel="noopener">Gen. Rel. Grav. 48, 94 (2016)</a>.</p>
+    </div>
+
+    <h2 id="explorer">Explore: the Penrose diagram of flat spacetime</h2>
+    <p>A Penrose diagram squeezes all of infinite spacetime into a finite picture while keeping light rays at 45&deg;. Infinity becomes a set of edges: light ends up on future null infinity, &#8464;&#8314;. These null edges are exactly the kind of boundary the group's work on action principles deals with. Drag the white event, or focus the diagram and use the arrow keys.</p>
+    <div class="explorer">
+      <canvas id="penrose" tabindex="0" aria-label="Interactive Penrose diagram. Use the arrow keys to move the event."></canvas>
+      <div class="readout">
+        <h3>The selected event</h3>
+        <div class="coords" id="penroseCoords">t = 0.40, r = 0.90</div>
+        <p id="penroseNote" style="margin:0"></p>
+        <ul class="legend">
+          <li><i style="background:#C9A227"></i>Future and past null infinity, &#8464;&#8314; and &#8464;&#8315;</li>
+          <li><i style="background:#F2D27A"></i>Future light rays from the event</li>
+          <li><i style="background:repeating-linear-gradient(90deg,#F09CB1 0 5px,transparent 5px 9px)"></i>Past light rays reaching the event</li>
+          <li><i style="background:rgba(201,162,39,.45)"></i>Causal future of the event</li>
+          <li><i style="background:rgba(230,170,185,.6);height:1px"></i>Lines of constant t and constant r</li>
+        </ul>
+        <p style="font-size:14.5px;color:#6E5158;margin:14px 0 0">Corners: i&#8314; is the far future, i&#8315; the far past and i&#8304; spatial infinity. The left edge is the centre, r = 0.</p>
+      </div>
+    </div>
+  </main>
+  <aside class="sidebar">
+    <div class="side-box toc"><h3>On this page</h3><div class="inner"><ul>
+      <li><a href="#/research/null">Null boundaries and gravitational actions</a></li><li><a href="#/research/lovelock">Lanczos–Lovelock gravity</a></li><li><a href="#/research/cosmo">Quantum information in cosmology</a></li><li><a href="#/research/particle">Foundations and particle physics</a></li>
+      <li><a href="#/research/null-term">The null boundary term</a></li>
+      <li><a href="#/research/explorer">Penrose diagram explorer</a></li>
+    </ul></div></div>
+    <div class="side-box side-leader">
+  <h3>Group Leader</h3>
+  <img src="photos/krishnamohan-parattu.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg|https://sps.iitmandi.ac.in/images/faculty/Krishnamohan_Parattu.png" data-initials="KP" data-ph-class="ph" alt="Photograph of Krishnamohan Parattu" loading="lazy">
+  <div class="who"><strong>Dr. Krishnamohan Parattu</strong><span>Assistant Professor, SPS, IIT Mandi</span>
+  <p style="margin:10px 0 0;font-size:15px"><a href="#/group-leader">Profile</a> &nbsp;|&nbsp; <a href="#/cv">Curriculum Vitae</a></p></div>
+</div>
+  </aside>
+</div>
+</div>
+<div class="route" data-route="group-leader" data-title="Group Leader: Dr. Krishnamohan Parattu | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a> &rsaquo; People &rsaquo; Group Leader</p><h1>Group Leader</h1></div></div>
+<div class="wrap layout">
+  <main class="content">
+    <div class="profile" id="profile">
+      <div class="photo-wrap"><img src="photos/krishnamohan-parattu.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg|https://sps.iitmandi.ac.in/images/faculty/Krishnamohan_Parattu.png" data-initials="KP" data-ph-class="ph" alt="Photograph of Krishnamohan Parattu" loading="lazy"></div>
+      <div>
+        <h2>Dr. Krishnamohan Parattu</h2>
+        <p class="title">Assistant Professor</p>
+        <address>School of Physical Sciences<br>Indian Institute of Technology Mandi<br>Kamand, Mandi, Himachal Pradesh 175005, India</address>
+        <dl>
+          <dt>Office</dt><dd>A7-102, South Campus</dd>
+          <dt>Email</dt><dd><a href="mailto:krishna@iitmandi.ac.in">krishna [at] iitmandi [dot] ac [dot] in</a><button class="copy" data-copy="krishna@iitmandi.ac.in" data-copy-msg="Email address copied">Copy</button></dd>
+          <dt>Phone</dt><dd>School office, <a href="tel:+911905267812">+91 1905 267812</a></dd>
+        </dl>
+        <div class="idlinks">
+          <a href="#/cv">Curriculum Vitae</a>
+          <a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a href="https://arxiv.org/search/?query=Parattu&searchtype=author" target="_blank" rel="noopener">arXiv</a>
+          <a href="https://inspirehep.net/authors?q=Parattu" target="_blank" rel="noopener">INSPIRE-HEP</a>
+          <a href="https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr" target="_blank" rel="noopener">Institute page</a>
+        </div>
+      </div>
+    </div>
+
+    <h2 id="bio">Biography</h2>
+    <p>Dr. Parattu describes himself as a mathematical physicist who applies mathematical techniques to many areas of physics. His first papers used discrete symmetry groups to explain the pattern of neutrino mixing. During his Ph.D. at IUCAA, Pune, under Prof. Thanu Padmanabhan, his focus moved to gravity: the dynamics of Einstein's general relativity and its higher-dimensional generalisation, Lanczos–Lovelock gravity.</p>
+    <p>He is best known for work on boundary terms for the gravitational action when the boundary is a null surface. His 2016 paper on this problem was the most cited paper of that year in <em>General Relativity and Gravitation</em>. After postdoctoral positions at the Perimeter Institute, IIT Madras, UNAM and PUCV, he joined IIT Mandi in 2023, where his group also applies quantum information theory to cosmology.</p>
+
+    <h2 id="experience">Professional Experience</h2>
+    <table class="cvtable"><thead><tr><th>Years</th><th>Position and institution</th></tr></thead><tbody><tr class="current"><td class="yr">2023 – present</td><td><strong>Assistant Professor</strong><small>School of Physical Sciences, Indian Institute of Technology Mandi</small></td></tr><tr><td class="yr">2018 – 2021</td><td><strong>Fondecyt Postdoctoral Fellow</strong><small>Pontificia Universidad Católica de Valparaíso (PUCV), Chile</small></td></tr><tr><td class="yr">2018</td><td><strong>DGAPA Postdoctoral Fellow</strong><small>Universidad Nacional Autónoma de México (UNAM), Mexico City</small></td></tr><tr><td class="yr">2016 – 2018</td><td><strong>SERB and Institute Postdoctoral Fellow</strong><small>Indian Institute of Technology Madras</small></td></tr><tr><td class="yr">2016</td><td><strong>Visiting Postdoctoral Fellow</strong><small>Perimeter Institute for Theoretical Physics, Waterloo, Canada</small></td></tr><tr><td class="yr">2010 – 2015</td><td><strong>Research Scholar (Ph.D.)</strong><small>Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune</small></td></tr><tr><td class="yr">2009 – 2010</td><td><strong>Project Assistant</strong><small>Indian Institute of Science, Bangalore</small></td></tr></tbody></table>
+
+    <h2 id="education">Education</h2>
+    <table class="cvtable"><thead><tr><th>Years</th><th>Degree and institution</th><th>Notes</th></tr></thead><tbody><tr><td class="yr">2010 – 2015</td><td><strong>Ph.D. in Physics</strong><small>IUCAA, Pune</small></td><td>Thesis advisor: Prof. Thanu Padmanabhan</td></tr><tr><td class="yr">2007 – 2009</td><td><strong>M.Sc. in Physics</strong><small>Indian Institute of Technology Bombay</small></td><td>Institute Silver Medal, topper of the batch</td></tr><tr><td class="yr">2007</td><td><strong>B.Sc. (Physics, Chemistry, Mathematics)</strong><small>Bangalore University</small></td><td>IISc Young Science Fellowship Programme</td></tr></tbody></table>
+
+    <h2 id="honours">Awards and Honours</h2>
+    <p style="font-size:15px;color:#6E5158">Entries marked in maroon are the principal distinctions.</p>
+    <ul class="honours"><li class="star"><strong>All-India Rank 1, GATE (Physics)</strong> (2009)<span>Graduate Aptitude Test in Engineering</span></li><li class="star"><strong>All-India Rank 1, JEST (Physics)</strong> (2009)<span>Joint Entrance Screening Test</span></li><li class="star"><strong>Institute Silver Medal, IIT Bombay</strong> (2009)<span>Topper, M.Sc. Physics, 2007–09 batch</span></li><li class="star"><strong>Editor&#x27;s Choice, General Relativity and Gravitation</strong> (2019)<span>“Null boundary terms for Lanczos–Lovelock gravity”</span></li><li class="star"><strong>Most cited paper of the year, General Relativity and Gravitation</strong> (2016)<span>“A boundary term for the gravitational action with null boundaries”</span></li><li class=""><strong>Shyama Prasad Mukherjee Fellowship (CSIR)</strong> (2014)<span>Upgraded to Senior Research Fellow in 2014</span></li><li class=""><strong>Fondecyt Postdoctoral Fellowship</strong> (2018 – 21)<span>ANID, Government of Chile</span></li><li class=""><strong>SERB Postdoctoral Fellowship</strong> (2016 – 18)<span>Science and Engineering Research Board, India</span></li><li class=""><strong>Physics GRE</strong> (2009)<span>Near-perfect score in the subject test</span></li><li class=""><strong>JAM 2007</strong> (2007)<span>Qualified for M.Sc. admission at the IITs</span></li><li class=""><strong>CSIR–UGC NET, Junior Research Fellowship</strong><span>Qualified</span></li><li class=""><strong>Young Science Fellowship Programme</strong><span>Indian Institute of Science, Bangalore</span></li><li class=""><strong>National Science Olympiad</strong><span>Among the top 25 in India</span></li><li class=""><strong>School science topper</strong><span>CBSE Class XII</span></li></ul>
+
+    <h2 id="interests">Research Interests</h2>
+    <ul><li><a href="#/research/null">Null boundaries and gravitational actions</a></li><li><a href="#/research/lovelock">Lanczos–Lovelock gravity</a></li><li><a href="#/research/cosmo">Quantum information in cosmology</a></li><li><a href="#/research/particle">Foundations and particle physics</a></li></ul>
+  </main>
+  <aside class="sidebar">
+    <div class="side-box toc"><h3>On this page</h3><div class="inner"><ul>
+      <li><a href="#/group-leader/profile">Profile</a></li><li><a href="#/group-leader/bio">Biography</a></li><li><a href="#/group-leader/experience">Professional Experience</a></li>
+      <li><a href="#/group-leader/education">Education</a></li><li><a href="#/group-leader/honours">Awards and Honours</a></li><li><a href="#/group-leader/interests">Research Interests</a></li>
+    </ul></div></div>
+    <div class="side-box"><h3>Curriculum Vitae</h3><div class="inner"><p style="margin:0 0 12px">The complete CV opens as a page you can read, print or save as a PDF.</p><a class="btn gold" href="#/cv">Open the full CV</a></div></div>
+    <div class="side-box"><h3>Contact</h3><div class="inner">
+  <address>Office A7-102, South Campus<br>School of Physical Sciences<br>IIT Mandi, Kamand 175005</address>
+  <p style="margin:8px 0 0"><a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a><br>School office: <a href="tel:+911905267812">01905-267812</a></p>
+</div></div>
+  </aside>
+</div>
+</div>
+<div class="route" data-route="members" data-title="Group Members | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a> &rsaquo; People &rsaquo; Group Members</p><h1>Group Members</h1><p class="intro">Doctoral scholars and Master's students working with Dr. Parattu at IIT Mandi.</p></div></div>
+<div class="wrap layout">
+  <main class="content">
+    <h2>Group Leader</h2>
+    <div class="people"><div class="person"><div class="pic"><img src="photos/krishnamohan-parattu.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/krishnamohan-parattu.jpg|https://sps.iitmandi.ac.in/images/faculty/Krishnamohan_Parattu.png" data-initials="KP" data-ph-class="pic-ph" alt="Photograph of Krishnamohan Parattu" loading="lazy"></div><strong>Krishnamohan Parattu</strong><span>Assistant Professor</span></div></div>
+    <p><a href="#/group-leader">Full profile</a> &nbsp;|&nbsp; <a href="#/cv">Curriculum Vitae</a></p>
+
+    <h2>Ph.D. Scholars</h2>
+    <div class="people"><div class="person"><div class="pic"><img src="photos/ajay-atwal.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/ajay-atwal.jpg" data-initials="AA" data-ph-class="pic-ph" alt="Photograph of Ajay Atwal" loading="lazy"></div><strong>Ajay Atwal</strong><span>Ph.D. scholar</span></div><div class="person"><div class="pic"><img src="photos/vivek-iyyad.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/vivek-iyyad.jpg" data-initials="VI" data-ph-class="pic-ph" alt="Photograph of Vivek Iyyad" loading="lazy"></div><strong>Vivek Iyyad</strong><span>Ph.D. scholar</span></div><div class="person"><div class="pic"><img src="photos/thejas-nair.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/thejas-nair.jpg" data-initials="TA" data-ph-class="pic-ph" alt="Photograph of Thejas A. Nair" loading="lazy"></div><strong>Thejas A. Nair</strong><span>Ph.D. scholar</span></div></div>
+
+    <h2>M.Sc. Students</h2>
+    <div class="people"><div class="person"><div class="pic"><img src="photos/himanshu-sharma.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/himanshu-sharma.jpg" data-initials="HS" data-ph-class="pic-ph" alt="Photograph of Himanshu Sharma" loading="lazy"></div><strong>Himanshu Sharma</strong><span>M.Sc. project student</span><em>Noise in quantum teleportation</em></div><div class="person"><div class="pic"><img src="photos/sanatan-bharadwaj.jpg" data-fallback="https://krishnamohan-parattuweb.netlify.app/photos/sanatan-bharadwaj.jpg" data-initials="SB" data-ph-class="pic-ph" alt="Photograph of Sanatan Bharadwaj" loading="lazy"></div><strong>Sanatan Bharadwaj</strong><span>M.Sc. project student</span><em>The Unruh effect and quantum gravity</em></div></div>
+
+    <h2 id="join">Join the group</h2>
+    <p>The group welcomes students with a strong interest in general relativity, quantum mechanics and mathematical physics.</p>
+    <ol class="steps">
+      <li><strong>Ph.D.:</strong> apply through the IIT Mandi Ph.D. admission process for the School of Physical Sciences, and mention your interest in gravity or quantum information in cosmology.</li>
+      <li><strong>M.Sc. projects:</strong> students of the M.Sc. Physics programme at IIT Mandi can write to Dr. Parattu to ask about available projects.</li>
+      <li><strong>Before you write:</strong> include a short CV, the courses you have taken in relativity and quantum mechanics, and a paragraph on what you would like to work on.</li>
+    </ol>
+    <p><a class="btn gold" href="#/contact">Write to the group</a></p>
+  </main>
+  <aside class="sidebar">
+    <div class="side-box"><h3>Quick links</h3><div class="inner"><ul>
+  <li><a href="#/cv">Curriculum Vitae (full)</a></li>
+  <li><a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar profile</a></li>
+  <li><a href="https://arxiv.org/search/?query=Parattu&searchtype=author" target="_blank" rel="noopener">Papers on arXiv</a></li>
+  <li><a href="https://inspirehep.net/authors?q=Parattu" target="_blank" rel="noopener">INSPIRE-HEP</a></li>
+  <li><a href="https://sps.iitmandi.ac.in/faculty_personal.php?id=4jqlmfr" target="_blank" rel="noopener">Institute faculty page</a></li>
+</ul></div></div>
+    <div class="side-box"><h3>Contact</h3><div class="inner">
+  <address>Office A7-102, South Campus<br>School of Physical Sciences<br>IIT Mandi, Kamand 175005</address>
+  <p style="margin:8px 0 0"><a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a><br>School office: <a href="tel:+911905267812">01905-267812</a></p>
+</div></div>
+  </aside>
+</div>
+</div>
+<div class="route" data-route="publications" data-title="Publications | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a> &rsaquo; Publications</p><h1>Publications</h1><p class="intro">Articles in peer-reviewed journals. Search by title, co-author, journal or year, and export any entry as BibTeX.</p></div></div>
+<div class="wrap layout wide">
+  <main class="content">
+    <div class="pubtools">
+      <label class="sr-only" for="pubSearch">Search publications</label>
+      <input id="pubSearch" type="search" placeholder="Search titles, co-authors, journals, years">
+      <label class="sr-only" for="pubTopic">Topic</label>
+      <select id="pubTopic"><option value="">All topics</option><option value="null">Null boundaries and gravitational actions</option><option value="lovelock">Lanczos–Lovelock gravity</option><option value="cosmo">Quantum information in cosmology</option><option value="particle">Foundations and particle physics</option></select>
+      <label class="sr-only" for="pubSort">Order</label>
+      <select id="pubSort"><option value="new">Newest first</option><option value="old">Oldest first</option></select>
+    </div>
+    <p class="pubcount" id="pubCount" aria-live="polite">8 journal articles</p>
+    <ol class="pubs" id="pubList"><li class="pub" data-year="2022" data-topic="cosmo" data-text="enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models r. n. raveendran k. parattu l. sriramkumar gen. rel. grav. general relativity and gravitation 2022 2206.05760 quantum information in cosmology" data-bibtex="@article{Raveendran:2022,
+  author        = {Raveendran, R. N. and Parattu, K. and Sriramkumar, L.},
+  title         = {{Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models}},
+  journal       = {General Relativity and Gravitation},
+  volume        = {54},
+  pages         = {91},
+  year          = {2022},
+  eprint        = {2206.05760},
+  archivePrefix = {arXiv}
+}" data-cite="R. N. Raveendran, K. Parattu, L. Sriramkumar, &quot;Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models,&quot; Gen. Rel. Grav. 54, 91 (2022), arXiv:2206.05760.">
+  <div class="num">8</div>
+  <div>
+    <p class="ptitle">Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models</p>
+    <p class="authors">R. N. Raveendran, <b>K. Parattu</b>, L. Sriramkumar</p>
+    <p class="journal">Gen. Rel. Grav. <b style="font-style:normal">54</b>, 91 (2022)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/2206.05760" target="_blank" rel="noopener">arXiv:2206.05760</a>
+      <a href="https://arxiv.org/pdf/2206.05760" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:2206.05760" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2019" data-topic="lovelock" data-text="null boundary terms for lanczos–lovelock gravity s. chakraborty k. parattu gen. rel. grav. general relativity and gravitation 2019 1806.08823 lanczos–lovelock gravity" data-bibtex="@article{Chakraborty:2018,
+  author        = {Chakraborty, S. and Parattu, K.},
+  title         = {{Null boundary terms for Lanczos--Lovelock gravity}},
+  journal       = {General Relativity and Gravitation},
+  volume        = {51},
+  pages         = {23},
+  year          = {2019},
+  eprint        = {1806.08823},
+  archivePrefix = {arXiv}
+}" data-cite="S. Chakraborty, K. Parattu, &quot;Null boundary terms for Lanczos–Lovelock gravity,&quot; Gen. Rel. Grav. 51, 23 (2019), arXiv:1806.08823.">
+  <div class="num">7</div>
+  <div>
+    <p class="ptitle">Null boundary terms for Lanczos–Lovelock gravity<span class="tag">Editor&#x27;s Choice</span></p>
+    <p class="authors">S. Chakraborty, <b>K. Parattu</b></p>
+    <p class="journal">Gen. Rel. Grav. <b style="font-style:normal">51</b>, 23 (2019)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1806.08823" target="_blank" rel="noopener">arXiv:1806.08823</a>
+      <a href="https://arxiv.org/pdf/1806.08823" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1806.08823" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2017" data-topic="lovelock" data-text="a novel derivation of the boundary term for the action in lanczos–lovelock gravity s. chakraborty k. parattu t. padmanabhan gen. rel. grav. general relativity and gravitation 2017 1703.00624 lanczos–lovelock gravity" data-bibtex="@article{Chakraborty:2017,
+  author        = {Chakraborty, S. and Parattu, K. and Padmanabhan, T.},
+  title         = {{A novel derivation of the boundary term for the action in Lanczos--Lovelock gravity}},
+  journal       = {General Relativity and Gravitation},
+  volume        = {49},
+  pages         = {121},
+  year          = {2017},
+  eprint        = {1703.00624},
+  archivePrefix = {arXiv}
+}" data-cite="S. Chakraborty, K. Parattu, T. Padmanabhan, &quot;A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity,&quot; Gen. Rel. Grav. 49, 121 (2017), arXiv:1703.00624.">
+  <div class="num">6</div>
+  <div>
+    <p class="ptitle">A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity</p>
+    <p class="authors">S. Chakraborty, <b>K. Parattu</b>, T. Padmanabhan</p>
+    <p class="journal">Gen. Rel. Grav. <b style="font-style:normal">49</b>, 121 (2017)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1703.00624" target="_blank" rel="noopener">arXiv:1703.00624</a>
+      <a href="https://arxiv.org/pdf/1703.00624" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1703.00624" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2016" data-topic="null" data-text="variational principle for gravity with null and non-null boundaries: a unified boundary counter-term k. parattu s. chakraborty t. padmanabhan eur. phys. j. c european physical journal c 2016 1602.07546 null boundaries and gravitational actions" data-bibtex="@article{Parattu:2016,
+  author        = {Parattu, K. and Chakraborty, S. and Padmanabhan, T.},
+  title         = {{Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term}},
+  journal       = {European Physical Journal C},
+  volume        = {76},
+  pages         = {129},
+  year          = {2016},
+  eprint        = {1602.07546},
+  archivePrefix = {arXiv}
+}" data-cite="K. Parattu, S. Chakraborty, T. Padmanabhan, &quot;Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term,&quot; Eur. Phys. J. C 76, 129 (2016), arXiv:1602.07546.">
+  <div class="num">5</div>
+  <div>
+    <p class="ptitle">Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term</p>
+    <p class="authors"><b>K. Parattu</b>, S. Chakraborty, T. Padmanabhan</p>
+    <p class="journal">Eur. Phys. J. C <b style="font-style:normal">76</b>, 129 (2016)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1602.07546" target="_blank" rel="noopener">arXiv:1602.07546</a>
+      <a href="https://arxiv.org/pdf/1602.07546" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1602.07546" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2016" data-topic="null" data-text="a boundary term for the gravitational action with null boundaries k. parattu s. chakraborty b. r. majhi t. padmanabhan gen. rel. grav. general relativity and gravitation 2016 1501.01053 null boundaries and gravitational actions" data-bibtex="@article{Parattu:2015,
+  author        = {Parattu, K. and Chakraborty, S. and Majhi, B. R. and Padmanabhan, T.},
+  title         = {{A boundary term for the gravitational action with null boundaries}},
+  journal       = {General Relativity and Gravitation},
+  volume        = {48},
+  pages         = {94},
+  year          = {2016},
+  eprint        = {1501.01053},
+  archivePrefix = {arXiv}
+}" data-cite="K. Parattu, S. Chakraborty, B. R. Majhi, T. Padmanabhan, &quot;A boundary term for the gravitational action with null boundaries,&quot; Gen. Rel. Grav. 48, 94 (2016), arXiv:1501.01053.">
+  <div class="num">4</div>
+  <div>
+    <p class="ptitle">A boundary term for the gravitational action with null boundaries<span class="tag">Most cited in GRG, 2016</span></p>
+    <p class="authors"><b>K. Parattu</b>, S. Chakraborty, B. R. Majhi, T. Padmanabhan</p>
+    <p class="journal">Gen. Rel. Grav. <b style="font-style:normal">48</b>, 94 (2016)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1501.01053" target="_blank" rel="noopener">arXiv:1501.01053</a>
+      <a href="https://arxiv.org/pdf/1501.01053" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1501.01053" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2015" data-topic="null" data-text="gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity s. chakraborty k. parattu t. padmanabhan jhep journal of high energy physics 2015 1505.05297 null boundaries and gravitational actions" data-bibtex="@article{Chakraborty:2015,
+  author        = {Chakraborty, S. and Parattu, K. and Padmanabhan, T.},
+  title         = {{Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity}},
+  journal       = {Journal of High Energy Physics},
+  volume        = {10},
+  pages         = {097},
+  year          = {2015},
+  eprint        = {1505.05297},
+  archivePrefix = {arXiv}
+}" data-cite="S. Chakraborty, K. Parattu, T. Padmanabhan, &quot;Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity,&quot; JHEP 10, 097 (2015), arXiv:1505.05297.">
+  <div class="num">3</div>
+  <div>
+    <p class="ptitle">Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity</p>
+    <p class="authors">S. Chakraborty, <b>K. Parattu</b>, T. Padmanabhan</p>
+    <p class="journal">JHEP <b style="font-style:normal">10</b>, 097 (2015)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1505.05297" target="_blank" rel="noopener">arXiv:1505.05297</a>
+      <a href="https://arxiv.org/pdf/1505.05297" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1505.05297" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2013" data-topic="null" data-text="structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm k. parattu b. r. majhi t. padmanabhan phys. rev. d physical review d 2013 1303.1535 null boundaries and gravitational actions" data-bibtex="@article{Parattu:2013,
+  author        = {Parattu, K. and Majhi, B. R. and Padmanabhan, T.},
+  title         = {{Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm}},
+  journal       = {Physical Review D},
+  volume        = {87},
+  pages         = {124011},
+  year          = {2013},
+  eprint        = {1303.1535},
+  archivePrefix = {arXiv}
+}" data-cite="K. Parattu, B. R. Majhi, T. Padmanabhan, &quot;Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm,&quot; Phys. Rev. D 87, 124011 (2013), arXiv:1303.1535.">
+  <div class="num">2</div>
+  <div>
+    <p class="ptitle">Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm</p>
+    <p class="authors"><b>K. Parattu</b>, B. R. Majhi, T. Padmanabhan</p>
+    <p class="journal">Phys. Rev. D <b style="font-style:normal">87</b>, 124011 (2013)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1303.1535" target="_blank" rel="noopener">arXiv:1303.1535</a>
+      <a href="https://arxiv.org/pdf/1303.1535" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1303.1535" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li><li class="pub" data-year="2011" data-topic="particle" data-text="tribimaximal mixing from small groups k. m. parattu a. wingerter phys. rev. d physical review d 2011 1012.2842 foundations and particle physics" data-bibtex="@article{Parattu:2010,
+  author        = {Parattu, K. M. and Wingerter, A.},
+  title         = {{Tribimaximal mixing from small groups}},
+  journal       = {Physical Review D},
+  volume        = {84},
+  pages         = {013011},
+  year          = {2011},
+  eprint        = {1012.2842},
+  archivePrefix = {arXiv}
+}" data-cite="K. M. Parattu, A. Wingerter, &quot;Tribimaximal mixing from small groups,&quot; Phys. Rev. D 84, 013011 (2011), arXiv:1012.2842.">
+  <div class="num">1</div>
+  <div>
+    <p class="ptitle">Tribimaximal mixing from small groups</p>
+    <p class="authors"><b>K. M. Parattu</b>, A. Wingerter</p>
+    <p class="journal">Phys. Rev. D <b style="font-style:normal">84</b>, 013011 (2011)</p>
+    <div class="plinks">
+      <a href="https://arxiv.org/abs/1012.2842" target="_blank" rel="noopener">arXiv:1012.2842</a>
+      <a href="https://arxiv.org/pdf/1012.2842" target="_blank" rel="noopener">PDF</a>
+      <a href="https://inspirehep.net/search?p=arxiv:1012.2842" target="_blank" rel="noopener">INSPIRE</a>
+      <button type="button" data-bib>BibTeX</button>
+      <button type="button" data-cite>Copy citation</button>
+    </div>
+  </div>
+</li></ol>
+    <div class="nomatch" id="pubNone" hidden>No articles match your search. Try a co-author's surname or a journal name, or <button class="copy" id="pubReset" type="button">clear the search</button>.</div>
+    <p style="margin-top:24px">For citation counts and the most recent preprints, see the <a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar profile</a> and the <a href="https://arxiv.org/search/?query=Parattu&searchtype=author" target="_blank" rel="noopener">arXiv listing</a>.</p>
+  </main>
+</div>
+<dialog class="bib" id="bibDialog" aria-label="BibTeX entry">
+  <div class="bar"><h3>BibTeX entry</h3><div class="btn-row"><button class="btn gold" id="bibCopy" type="button">Copy BibTeX</button><button class="btn" id="bibClose" type="button">Close</button></div></div>
+  <pre id="bibText"></pre>
+</dialog>
+</div>
+<div class="route" data-route="contact" data-title="Contact | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a> &rsaquo; Contact</p><h1>Contact</h1><p class="intro">Write by email or visit the office on the South Campus of IIT Mandi.</p></div></div>
+<div class="wrap layout wide">
+  <main class="content contact-grid">
+    <div>
+      <h2>Address</h2>
+      <address style="font-style:normal">Dr. Krishnamohan Parattu<br>Office A7-102, South Campus<br>School of Physical Sciences<br>Indian Institute of Technology Mandi<br>Kamand, Mandi, Himachal Pradesh 175005, India</address>
+      <p><strong>Email:</strong> <a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a> <button class="copy" data-copy="krishna@iitmandi.ac.in" data-copy-msg="Email address copied">Copy</button><br>
+      <strong>School office:</strong> <a href="tel:+911905267812">+91 1905 267812</a>, <a href="mailto:spsoffice@iitmandi.ac.in">spsoffice@iitmandi.ac.in</a></p>
+      <iframe class="map" title="Map showing IIT Mandi South Campus, Kamand" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=IIT%20Mandi%20South%20Campus%2C%20Kamand&amp;z=14&amp;output=embed"></iframe>
+    </div>
+    <div>
+      <h2>Send a message</h2>
+      <form class="msg" id="contactForm" novalidate>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Your email address<input name="email" type="email" autocomplete="email" required></label>
+        <label>Reason for writing
+          <select name="topic"><option>Ph.D. enquiry</option><option>M.Sc. project enquiry</option><option>Research collaboration</option><option>Seminar or talk invitation</option><option>Other</option></select>
+        </label>
+        <label>Subject<input name="subject"></label>
+        <label>Message<textarea name="message" required></textarea></label>
+        <p class="form-error" id="formError" role="alert"></p>
+        <div><button class="btn gold" type="submit">Open in my email app</button></div>
+        <p style="font-size:14.5px;color:#6E5158;margin:0">This form opens a pre-filled email in your own email app. Nothing is stored on this website.</p>
+      </form>
+    </div>
+  </main>
+</div>
+</div>
+<div class="route cvpage" data-route="cv" data-title="Curriculum Vitae: Dr. Krishnamohan Parattu" hidden>
+<div class="cv-toolbar"><div class="in">
+  <span class="title">Curriculum Vitae</span>
+  <a href="#/">Back to the website</a>
+  <button class="primary" onclick="window.print()">Print or save as PDF</button>
+</div></div>
+
+<article class="sheet">
+  <header class="cv-head">
+    <div>
+      <h1>Dr. Krishnamohan Parattu</h1>
+      <p class="pos">Assistant Professor, School of Physical Sciences<br>Indian Institute of Technology Mandi</p>
+    </div>
+    <div class="contact">
+      Office A7-102, South Campus, IIT Mandi<br>
+      Kamand, Himachal Pradesh 175005, India<br>
+      <a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a><br>
+      <a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ">Google Scholar profile</a>
+    </div>
+  </header>
+
+  <section class="cv-sec"><h2>Research Interests</h2>
+    <p style="margin:0">Mathematical physics; boundary terms and variational principles for gravity, especially on null surfaces; Lanczos–Lovelock gravity; horizon thermodynamics and emergent gravity; quantum information in cosmology; discrete flavour symmetries and neutrino mixing.</p>
+  </section>
+
+  <section class="cv-sec"><h2>Academic Positions</h2><div class="row"><div class="when">2023 – present</div><div><strong>Assistant Professor</strong><div class="sub">School of Physical Sciences, Indian Institute of Technology Mandi</div></div></div><div class="row"><div class="when">2018 – 2021</div><div><strong>Fondecyt Postdoctoral Fellow</strong><div class="sub">Pontificia Universidad Católica de Valparaíso (PUCV), Chile</div></div></div><div class="row"><div class="when">2018</div><div><strong>DGAPA Postdoctoral Fellow</strong><div class="sub">Universidad Nacional Autónoma de México (UNAM), Mexico City</div></div></div><div class="row"><div class="when">2016 – 2018</div><div><strong>SERB and Institute Postdoctoral Fellow</strong><div class="sub">Indian Institute of Technology Madras</div></div></div><div class="row"><div class="when">2016</div><div><strong>Visiting Postdoctoral Fellow</strong><div class="sub">Perimeter Institute for Theoretical Physics, Waterloo, Canada</div></div></div><div class="row"><div class="when">2010 – 2015</div><div><strong>Research Scholar (Ph.D.)</strong><div class="sub">Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune</div></div></div><div class="row"><div class="when">2009 – 2010</div><div><strong>Project Assistant</strong><div class="sub">Indian Institute of Science, Bangalore</div></div></div></section>
+  <section class="cv-sec"><h2>Education</h2><div class="row"><div class="when">2010 – 2015</div><div><strong>Ph.D. in Physics</strong>, IUCAA, Pune<div class="sub">Thesis advisor: Prof. Thanu Padmanabhan</div></div></div><div class="row"><div class="when">2007 – 2009</div><div><strong>M.Sc. in Physics</strong>, Indian Institute of Technology Bombay<div class="sub">Institute Silver Medal, topper of the batch</div></div></div><div class="row"><div class="when">2007</div><div><strong>B.Sc. (Physics, Chemistry, Mathematics)</strong>, Bangalore University<div class="sub">IISc Young Science Fellowship Programme</div></div></div></section>
+  <section class="cv-sec"><h2>Awards, Fellowships and Honours</h2><div class="row"><div class="when">2009</div><div><strong>All-India Rank 1, GATE (Physics)</strong><div class="sub">Graduate Aptitude Test in Engineering</div></div></div><div class="row"><div class="when">2009</div><div><strong>All-India Rank 1, JEST (Physics)</strong><div class="sub">Joint Entrance Screening Test</div></div></div><div class="row"><div class="when">2009</div><div><strong>Institute Silver Medal, IIT Bombay</strong><div class="sub">Topper, M.Sc. Physics, 2007–09 batch</div></div></div><div class="row"><div class="when">2019</div><div><strong>Editor&#x27;s Choice, General Relativity and Gravitation</strong><div class="sub">“Null boundary terms for Lanczos–Lovelock gravity”</div></div></div><div class="row"><div class="when">2016</div><div><strong>Most cited paper of the year, General Relativity and Gravitation</strong><div class="sub">“A boundary term for the gravitational action with null boundaries”</div></div></div><div class="row"><div class="when">2014</div><div><strong>Shyama Prasad Mukherjee Fellowship (CSIR)</strong><div class="sub">Upgraded to Senior Research Fellow in 2014</div></div></div><div class="row"><div class="when">2018 – 21</div><div><strong>Fondecyt Postdoctoral Fellowship</strong><div class="sub">ANID, Government of Chile</div></div></div><div class="row"><div class="when">2016 – 18</div><div><strong>SERB Postdoctoral Fellowship</strong><div class="sub">Science and Engineering Research Board, India</div></div></div><div class="row"><div class="when">2009</div><div><strong>Physics GRE</strong><div class="sub">Near-perfect score in the subject test</div></div></div><div class="row"><div class="when">2007</div><div><strong>JAM 2007</strong><div class="sub">Qualified for M.Sc. admission at the IITs</div></div></div><div class="row"><div class="when"></div><div><strong>CSIR–UGC NET, Junior Research Fellowship</strong><div class="sub">Qualified</div></div></div><div class="row"><div class="when"></div><div><strong>Young Science Fellowship Programme</strong><div class="sub">Indian Institute of Science, Bangalore</div></div></div><div class="row"><div class="when"></div><div><strong>National Science Olympiad</strong><div class="sub">Among the top 25 in India</div></div></div><div class="row"><div class="when"></div><div><strong>School science topper</strong><div class="sub">CBSE Class XII</div></div></div></section>
+  <section class="cv-sec"><h2>Publications in Refereed Journals</h2><ol class="cv-pubs" reversed><li>R. N. Raveendran, <b>K. Parattu</b>, L. Sriramkumar, <span class="t">“Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models”</span>, Gen. Rel. Grav. <b style="color:inherit">54</b>, 91 (2022), <a href="https://arxiv.org/abs/2206.05760">arXiv:2206.05760</a>.</li><li>S. Chakraborty, <b>K. Parattu</b>, <span class="t">“Null boundary terms for Lanczos–Lovelock gravity”</span>, Gen. Rel. Grav. <b style="color:inherit">51</b>, 23 (2019), <a href="https://arxiv.org/abs/1806.08823">arXiv:1806.08823</a>. <strong>Editor&#x27;s Choice.</strong></li><li>S. Chakraborty, <b>K. Parattu</b>, T. Padmanabhan, <span class="t">“A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity”</span>, Gen. Rel. Grav. <b style="color:inherit">49</b>, 121 (2017), <a href="https://arxiv.org/abs/1703.00624">arXiv:1703.00624</a>.</li><li><b>K. Parattu</b>, S. Chakraborty, T. Padmanabhan, <span class="t">“Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term”</span>, Eur. Phys. J. C <b style="color:inherit">76</b>, 129 (2016), <a href="https://arxiv.org/abs/1602.07546">arXiv:1602.07546</a>.</li><li><b>K. Parattu</b>, S. Chakraborty, B. R. Majhi, T. Padmanabhan, <span class="t">“A boundary term for the gravitational action with null boundaries”</span>, Gen. Rel. Grav. <b style="color:inherit">48</b>, 94 (2016), <a href="https://arxiv.org/abs/1501.01053">arXiv:1501.01053</a>. <strong>Most cited in GRG, 2016.</strong></li><li>S. Chakraborty, <b>K. Parattu</b>, T. Padmanabhan, <span class="t">“Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity”</span>, JHEP <b style="color:inherit">10</b>, 097 (2015), <a href="https://arxiv.org/abs/1505.05297">arXiv:1505.05297</a>.</li><li><b>K. Parattu</b>, B. R. Majhi, T. Padmanabhan, <span class="t">“Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm”</span>, Phys. Rev. D <b style="color:inherit">87</b>, 124011 (2013), <a href="https://arxiv.org/abs/1303.1535">arXiv:1303.1535</a>.</li><li><b>K. M. Parattu</b>, A. Wingerter, <span class="t">“Tribimaximal mixing from small groups”</span>, Phys. Rev. D <b style="color:inherit">84</b>, 013011 (2011), <a href="https://arxiv.org/abs/1012.2842">arXiv:1012.2842</a>.</li></ol></section>
+  <section class="cv-sec"><h2>Current Students</h2><ul class="plain"><li>Ajay Atwal, Ph.D. scholar</li><li>Vivek Iyyad, Ph.D. scholar</li><li>Thejas A. Nair, Ph.D. scholar</li><li>Himanshu Sharma, M.Sc. project: noise in quantum teleportation</li><li>Sanatan Bharadwaj, M.Sc. project: the unruh effect and quantum gravity</li></ul></section>
+
+  <footer class="cv-foot"><span>Krishnamohan Parattu, Curriculum Vitae</span><span>Updated December 2026</span></footer>
+</article>
+</div>
+<div class="route" data-route="not-found" data-title="Page not found | Parattu Group, IIT Mandi" hidden>
+<div class="pagehead"><div class="wrap"><p class="crumbs"><a href="#/">Home</a></p><h1>Page not found</h1></div></div>
+<div class="wrap layout wide"><main class="content">
+  <p>The page you asked for is not on this website. It may have moved when the site was reorganised.</p>
+  <p class="btn-row"><a class="btn gold" href="#/">Go to the home page</a><a class="btn" href="#/publications">Publications</a><a class="btn" href="#/cv">Curriculum Vitae</a></p>
+</main></div>
+</div>
+</div>
+
+<footer class="site">
+  <div class="wrap cols">
+    <div>
+      <h4>Parattu Group</h4>
+      <address>School of Physical Sciences<br>Indian Institute of Technology Mandi<br>Office A7-102, South Campus, Kamand<br>Mandi, Himachal Pradesh 175005, India</address>
+      <p style="margin:10px 0 0"><a href="mailto:krishna@iitmandi.ac.in">krishna@iitmandi.ac.in</a></p>
+    </div>
+    <div>
+      <h4>This website</h4>
+      <ul>
+        <li><a href="#/research">Research</a></li>
+        <li><a href="#/group-leader">Group Leader</a></li>
+        <li><a href="#/members">Group Members</a></li>
+        <li><a href="#/publications">Publications</a></li>
+        <li><a href="#/cv">Curriculum Vitae</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Elsewhere</h4>
+      <ul>
+        <li><a href="https://iitmandi.ac.in" target="_blank" rel="noopener">IIT Mandi</a></li>
+        <li><a href="https://sps.iitmandi.ac.in" target="_blank" rel="noopener">School of Physical Sciences</a></li>
+        <li><a href="https://scholar.google.com/citations?hl=en&user=NDl2mooAAAAJ" target="_blank" rel="noopener">Google Scholar</a></li>
+        <li><a href="https://arxiv.org/search/?query=Parattu&searchtype=author" target="_blank" rel="noopener">arXiv</a></li>
+        <li><a href="https://inspirehep.net/authors?q=Parattu" target="_blank" rel="noopener">INSPIRE-HEP</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="bottom"><div class="wrap"><span>&copy; <span id="year">2026</span> Parattu Group, IIT Mandi. All rights reserved.</span><span>Last updated December 2026</span></div></div>
+</footer>
+
+<dialog class="search" id="searchDialog" aria-label="Search this website">
+  <div class="search-head">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6E5158" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="searchInput" type="search" placeholder="Search papers, positions, honours, people" aria-label="Search">
+    <button class="copy" id="searchClose">Close</button>
+  </div>
+  <ul class="search-results" id="searchResults"></ul>
+  <div class="search-foot">Use the arrow keys to move and Enter to open. Press / on any page to search.</div>
+</dialog>
+
+
+<script>
+/* Generated by build/build.py. Edit the data there, not here. */
+window.SEARCH_INDEX = [
+ {
+  "t": "Enhanced power on small scales and evolution of quantum state of perturbations in single and two field inflationary models",
+  "s": "Publication, Gen. Rel. Grav. 2022",
+  "u": "#/publications?q=2206.05760",
+  "k": "R. N. Raveendran K. Parattu L. Sriramkumar General Relativity and Gravitation Quantum information in cosmology"
+ },
+ {
+  "t": "Null boundary terms for Lanczos–Lovelock gravity",
+  "s": "Publication, Gen. Rel. Grav. 2019",
+  "u": "#/publications?q=1806.08823",
+  "k": "S. Chakraborty K. Parattu General Relativity and Gravitation Lanczos–Lovelock gravity"
+ },
+ {
+  "t": "A novel derivation of the boundary term for the action in Lanczos–Lovelock gravity",
+  "s": "Publication, Gen. Rel. Grav. 2017",
+  "u": "#/publications?q=1703.00624",
+  "k": "S. Chakraborty K. Parattu T. Padmanabhan General Relativity and Gravitation Lanczos–Lovelock gravity"
+ },
+ {
+  "t": "Variational principle for gravity with null and non-null boundaries: a unified boundary counter-term",
+  "s": "Publication, Eur. Phys. J. C 2016",
+  "u": "#/publications?q=1602.07546",
+  "k": "K. Parattu S. Chakraborty T. Padmanabhan European Physical Journal C Null boundaries and gravitational actions"
+ },
+ {
+  "t": "A boundary term for the gravitational action with null boundaries",
+  "s": "Publication, Gen. Rel. Grav. 2016",
+  "u": "#/publications?q=1501.01053",
+  "k": "K. Parattu S. Chakraborty B. R. Majhi T. Padmanabhan General Relativity and Gravitation Null boundaries and gravitational actions"
+ },
+ {
+  "t": "Gravitational field equations near an arbitrary null surface expressed as a thermodynamic identity",
+  "s": "Publication, JHEP 2015",
+  "u": "#/publications?q=1505.05297",
+  "k": "S. Chakraborty K. Parattu T. Padmanabhan Journal of High Energy Physics Null boundaries and gravitational actions"
+ },
+ {
+  "t": "Structure of the gravitational action and its relation with horizon thermodynamics and emergent gravity paradigm",
+  "s": "Publication, Phys. Rev. D 2013",
+  "u": "#/publications?q=1303.1535",
+  "k": "K. Parattu B. R. Majhi T. Padmanabhan Physical Review D Null boundaries and gravitational actions"
+ },
+ {
+  "t": "Tribimaximal mixing from small groups",
+  "s": "Publication, Phys. Rev. D 2011",
+  "u": "#/publications?q=1012.2842",
+  "k": "K. M. Parattu A. Wingerter Physical Review D Foundations and particle physics"
+ },
+ {
+  "t": "Assistant Professor",
+  "s": "School of Physical Sciences, Indian Institute of Technology Mandi, 2023 – present",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "Fondecyt Postdoctoral Fellow",
+  "s": "Pontificia Universidad Católica de Valparaíso (PUCV), Chile, 2018 – 2021",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "DGAPA Postdoctoral Fellow",
+  "s": "Universidad Nacional Autónoma de México (UNAM), Mexico City, 2018",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "SERB and Institute Postdoctoral Fellow",
+  "s": "Indian Institute of Technology Madras, 2016 – 2018",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "Visiting Postdoctoral Fellow",
+  "s": "Perimeter Institute for Theoretical Physics, Waterloo, Canada, 2016",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "Research Scholar (Ph.D.)",
+  "s": "Inter-University Centre for Astronomy and Astrophysics (IUCAA), Pune, 2010 – 2015",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "Project Assistant",
+  "s": "Indian Institute of Science, Bangalore, 2009 – 2010",
+  "u": "#/group-leader/experience",
+  "k": "position"
+ },
+ {
+  "t": "Ph.D. in Physics",
+  "s": "IUCAA, Pune, 2010 – 2015",
+  "u": "#/group-leader/education",
+  "k": "Thesis advisor: Prof. Thanu Padmanabhan education degree"
+ },
+ {
+  "t": "M.Sc. in Physics",
+  "s": "Indian Institute of Technology Bombay, 2007 – 2009",
+  "u": "#/group-leader/education",
+  "k": "Institute Silver Medal, topper of the batch education degree"
+ },
+ {
+  "t": "B.Sc. (Physics, Chemistry, Mathematics)",
+  "s": "Bangalore University, 2007",
+  "u": "#/group-leader/education",
+  "k": "IISc Young Science Fellowship Programme education degree"
+ },
+ {
+  "t": "All-India Rank 1, GATE (Physics)",
+  "s": "Honour. Graduate Aptitude Test in Engineering",
+  "u": "#/group-leader/honours",
+  "k": "award 2009"
+ },
+ {
+  "t": "All-India Rank 1, JEST (Physics)",
+  "s": "Honour. Joint Entrance Screening Test",
+  "u": "#/group-leader/honours",
+  "k": "award 2009"
+ },
+ {
+  "t": "Institute Silver Medal, IIT Bombay",
+  "s": "Honour. Topper, M.Sc. Physics, 2007–09 batch",
+  "u": "#/group-leader/honours",
+  "k": "award 2009"
+ },
+ {
+  "t": "Editor's Choice, General Relativity and Gravitation",
+  "s": "Honour. “Null boundary terms for Lanczos–Lovelock gravity”",
+  "u": "#/group-leader/honours",
+  "k": "award 2019"
+ },
+ {
+  "t": "Most cited paper of the year, General Relativity and Gravitation",
+  "s": "Honour. “A boundary term for the gravitational action with null boundaries”",
+  "u": "#/group-leader/honours",
+  "k": "award 2016"
+ },
+ {
+  "t": "Shyama Prasad Mukherjee Fellowship (CSIR)",
+  "s": "Honour. Upgraded to Senior Research Fellow in 2014",
+  "u": "#/group-leader/honours",
+  "k": "award 2014"
+ },
+ {
+  "t": "Fondecyt Postdoctoral Fellowship",
+  "s": "Honour. ANID, Government of Chile",
+  "u": "#/group-leader/honours",
+  "k": "award 2018 – 21"
+ },
+ {
+  "t": "SERB Postdoctoral Fellowship",
+  "s": "Honour. Science and Engineering Research Board, India",
+  "u": "#/group-leader/honours",
+  "k": "award 2016 – 18"
+ },
+ {
+  "t": "Physics GRE",
+  "s": "Honour. Near-perfect score in the subject test",
+  "u": "#/group-leader/honours",
+  "k": "award 2009"
+ },
+ {
+  "t": "JAM 2007",
+  "s": "Honour. Qualified for M.Sc. admission at the IITs",
+  "u": "#/group-leader/honours",
+  "k": "award 2007"
+ },
+ {
+  "t": "CSIR–UGC NET, Junior Research Fellowship",
+  "s": "Honour. Qualified",
+  "u": "#/group-leader/honours",
+  "k": "award "
+ },
+ {
+  "t": "Young Science Fellowship Programme",
+  "s": "Honour. Indian Institute of Science, Bangalore",
+  "u": "#/group-leader/honours",
+  "k": "award "
+ },
+ {
+  "t": "National Science Olympiad",
+  "s": "Honour. Among the top 25 in India",
+  "u": "#/group-leader/honours",
+  "k": "award "
+ },
+ {
+  "t": "School science topper",
+  "s": "Honour. CBSE Class XII",
+  "u": "#/group-leader/honours",
+  "k": "award "
+ },
+ {
+  "t": "Null boundaries and gravitational actions",
+  "s": "Research thread",
+  "u": "#/research/null",
+  "k": "For the variational principle of general relativity to be well posed, the action needs a boundary term. The Gibbons–Hawking–York term does this for timelike and spacelike boundaries but fails when the boundary is null, the kind of surface that light rays generate and that black-hole horizons are made of. This work finds the right boundary term for null surfaces and a single counter-term that works for every kind of boundary.",
+  "featured": true
+ },
+ {
+  "t": "Lanczos–Lovelock gravity",
+  "s": "Research thread",
+  "u": "#/research/lovelock",
+  "k": "Lanczos–Lovelock theories are the natural generalisations of Einstein's theory to higher dimensions: their field equations stay second order in derivatives of the metric. The group studies their boundary terms, including on null surfaces, and how their structure connects with horizon thermodynamics and the emergent gravity paradigm.",
+  "featured": true
+ },
+ {
+  "t": "Quantum information in cosmology",
+  "s": "Research thread",
+  "u": "#/research/cosmo",
+  "k": "The large-scale structure of the universe began as quantum fluctuations during inflation. Tools from quantum information theory, such as entanglement, squeezing and decoherence, help describe how the quantum state of these perturbations evolves and how it came to look classical.",
+  "featured": true
+ },
+ {
+  "t": "Foundations and particle physics",
+  "s": "Research thread",
+  "u": "#/research/particle",
+  "k": "Earlier work used small discrete symmetry groups to explain the observed pattern of neutrino mixing, and studied the transition from quantum to classical behaviour.",
+  "featured": true
+ },
+ {
+  "t": "Ajay Atwal",
+  "s": "Ph.D. scholar",
+  "u": "#/members",
+  "k": "student member"
+ },
+ {
+  "t": "Vivek Iyyad",
+  "s": "Ph.D. scholar",
+  "u": "#/members",
+  "k": "student member"
+ },
+ {
+  "t": "Thejas A. Nair",
+  "s": "Ph.D. scholar",
+  "u": "#/members",
+  "k": "student member"
+ },
+ {
+  "t": "Himanshu Sharma",
+  "s": "M.Sc. student, Noise in quantum teleportation",
+  "u": "#/members",
+  "k": "student member"
+ },
+ {
+  "t": "Sanatan Bharadwaj",
+  "s": "M.Sc. student, The Unruh effect and quantum gravity",
+  "u": "#/members",
+  "k": "student member"
+ },
+ {
+  "t": "Curriculum Vitae",
+  "s": "The complete CV, printable",
+  "u": "#/cv",
+  "k": "cv resume pdf",
+  "featured": true
+ },
+ {
+  "t": "Group Leader",
+  "s": "Dr. Krishnamohan Parattu, profile",
+  "u": "#/group-leader",
+  "k": "profile biography",
+  "featured": true
+ },
+ {
+  "t": "Penrose diagram explorer",
+  "s": "Interactive diagram on the research page",
+  "u": "#/research/explorer",
+  "k": "conformal infinity interactive",
+  "featured": true
+ },
+ {
+  "t": "Contact and office address",
+  "s": "A7-102, South Campus, IIT Mandi",
+  "u": "#/contact",
+  "k": "email phone map address",
+  "featured": true
+ },
+ {
+  "t": "Join the group",
+  "s": "Ph.D. and M.Sc. openings",
+  "u": "#/members/join",
+  "k": "admission apply openings phd msc"
+ }
+];
+
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script>
+/* Parattu Group website: shared behaviour for every page */
+(function () {
+  "use strict";
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---------- toast ---------- */
+  var toastEl = document.createElement("div");
+  toastEl.className = "toast"; toastEl.setAttribute("role", "status");
+  document.body.appendChild(toastEl);
+  var toastTimer;
+  window.siteToast = function (msg) {
+    toastEl.textContent = msg; toastEl.classList.add("show");
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 1800);
+  };
+  window.copyText = function (text, msg) {
+    function done() { window.siteToast(msg || "Copied"); }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(text).then(done, fallback); }
+    else fallback();
+    function fallback() {
+      var t = document.createElement("textarea"); t.value = text; document.body.appendChild(t);
+      t.select(); try { document.execCommand("copy"); } catch (e) {} t.remove(); done();
+    }
+  };
+  $$("[data-copy]").forEach(function (b) {
+    b.addEventListener("click", function () { window.copyText(b.getAttribute("data-copy"), b.getAttribute("data-copy-msg") || "Copied"); });
+  });
+
+  /* ---------- mobile menu + submenus ---------- */
+  var toggle = $(".menu-toggle"), nav = $(".mainnav");
+  if (toggle && nav) {
+    toggle.addEventListener("click", function () {
+      var open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+      toggle.textContent = open ? "Close" : "Menu";
+    });
+  }
+  $$(".sub-toggle").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var li = b.parentElement, open = li.classList.toggle("open");
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest(".mainnav li")) $$(".mainnav li.open").forEach(function (li) { li.classList.remove("open"); });
+  });
+
+  /* ---------- photos: try local file, then the old site, then initials ---------- */
+  $$("img[data-fallback]").forEach(function (img) {
+    var stage = 0;
+    img.addEventListener("error", function () {
+      stage++;
+      var alts = (img.getAttribute("data-fallback") || "").split("|").filter(Boolean);
+      if (stage <= alts.length) { img.src = alts[stage - 1]; return; }
+      var box = document.createElement("div");
+      box.className = img.getAttribute("data-ph-class") || "ph";
+      box.textContent = img.getAttribute("data-initials") || "";
+      box.setAttribute("role", "img"); box.setAttribute("aria-label", img.alt);
+      img.replaceWith(box);
+    });
+    if (img.complete && img.naturalWidth === 0 && img.src) img.dispatchEvent(new Event("error"));
+  });
+
+  /* ---------- back to top ---------- */
+  var top = document.createElement("button");
+  top.className = "to-top"; top.setAttribute("aria-label", "Back to top"); top.innerHTML = "&#8593;";
+  document.body.appendChild(top);
+  top.addEventListener("click", function () { window.scrollTo(0, 0); });
+  window.addEventListener("scroll", function () { top.classList.toggle("show", window.scrollY > 600); }, { passive: true });
+
+  /* ---------- "on this page" highlighting ---------- */
+  var tocLinks = $$(".toc a[href^='#']");
+  if (tocLinks.length) {
+    var targets = tocLinks.map(function (a) { return document.getElementById(a.getAttribute("href").split("/").pop()); });
+    var spy = function () {
+      var current = -1, first = -1;
+      targets.forEach(function (t, i) { if (!t || t.offsetParent === null) return; if (first < 0) first = i; if (t.getBoundingClientRect().top < 160) current = i; });
+      if (current < 0) current = first;
+      tocLinks.forEach(function (a, i) { a.classList.toggle("active", i === current); });
+    };
+    window.addEventListener("scroll", spy, { passive: true }); spy();
+  }
+
+  /* ---------- site search ---------- */
+  var dlg = $("#searchDialog"), input = $("#searchInput"), list = $("#searchResults");
+  var index = window.SEARCH_INDEX || [], hits = [], sel = 0;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+  function run() {
+    var q = input.value.trim().toLowerCase();
+    hits = q ? index.filter(function (i) { return (i.t + " " + i.s + " " + (i.k || "")).toLowerCase().indexOf(q) > -1; }).slice(0, 14)
+             : index.filter(function (i) { return i.featured; });
+    sel = 0;
+    list.innerHTML = hits.length
+      ? hits.map(function (h, i) { return '<li><a href="' + h.u + '" aria-selected="' + (i === 0) + '">' + esc(h.t) + "<small>" + esc(h.s) + "</small></a></li>"; }).join("")
+      : '<li style="padding:14px;color:#6E5158">Nothing matches “' + esc(input.value) + '”. Try a co-author, a journal, a year or a topic such as “null”.</li>';
+  }
+  function openSearch() { if (!dlg) return; dlg.showModal(); input.value = ""; run(); input.focus(); }
+  $$(".search-open").forEach(function (b) { b.addEventListener("click", openSearch); });
+  if (dlg) {
+    input.addEventListener("input", run);
+    input.addEventListener("keydown", function (e) {
+      var links = $$("a", list); if (!links.length) return;
+      if (e.key === "ArrowDown" || e.key === "ArrowUp") {
+        e.preventDefault(); sel = (sel + (e.key === "ArrowDown" ? 1 : -1) + links.length) % links.length;
+        links.forEach(function (a, i) { a.setAttribute("aria-selected", i === sel); }); links[sel].scrollIntoView({ block: "nearest" });
+      }
+      if (e.key === "Enter") { e.preventDefault(); window.location.href = links[sel].getAttribute("href"); dlg.close(); }
+    });
+    $("#searchClose").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });
+  }
+  document.addEventListener("keydown", function (e) {
+    var typing = /INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName);
+    if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) { e.preventDefault(); openSearch(); }
+  });
+
+  /* ---------- contact form: opens the visitor's email app ---------- */
+  var form = $("#contactForm");
+  if (form) {
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var err = $("#formError"), name = form.name.value.trim(), mail = form.email.value.trim(), msg = form.message.value.trim();
+      if (!name || !mail || !msg) { err.textContent = "Add your name, email address and a message, then send again."; return; }
+      if (!/^\S+@\S+\.\S+$/.test(mail)) { err.textContent = "Enter an email address in the form name@example.com."; return; }
+      err.textContent = "";
+      var subject = form.topic.value + (form.subject.value.trim() ? ": " + form.subject.value.trim() : "");
+      var body = msg + "\n\n" + name + "\n" + mail;
+      window.location.href = "mailto:krishna@iitmandi.ac.in?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      window.siteToast("Opening your email app");
+    });
+  }
+
+  /* ---------- equations (KaTeX, when loaded) ---------- */
+  if (window.katex) {
+    $$("[data-tex]").forEach(function (el) {
+      try { window.katex.render(el.getAttribute("data-tex"), el, { displayMode: true, throwOnError: false }); } catch (e) {}
+    });
+  }
+
+  var yr = $("#year"); if (yr) yr.textContent = new Date().getFullYear();
+})();
+
+</script>
+<script>
+/* Home banner: an interactive spacetime (Minkowski) diagram.
+   Time runs up, space runs across, light travels on 45-degree lines.
+   Moving the pointer shows the light cone of that event; a click sends out light rays. */
+(function () {
+  "use strict";
+  var cv = document.getElementById("spacetime");
+  if (!cv) return;
+  var ctx = cv.getContext("2d");
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var W = 0, H = 0, pointer = null, pulses = [], lastAuto = 0;
+  var GOLD = "201,162,39", BLUE = "230,125,151";
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr;
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (reduce) draw(0);
+  }
+
+  function background() {
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, "#460A19"); g.addColorStop(1, "#590E21");
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    // coordinate grid
+    var step = 48;
+    ctx.strokeStyle = "rgba(220,160,175,0.07)"; ctx.lineWidth = 1; ctx.beginPath();
+    for (var x = 0; x <= W; x += step) { ctx.moveTo(x + 0.5, 0); ctx.lineTo(x + 0.5, H); }
+    for (var y = 0; y <= H; y += step) { ctx.moveTo(0, y + 0.5); ctx.lineTo(W, y + 0.5); }
+    ctx.stroke();
+    // a null surface crossing the banner
+    var nx = W * 0.56;
+    ctx.save(); ctx.setLineDash([7, 9]); ctx.strokeStyle = "rgba(" + GOLD + ",0.35)"; ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.moveTo(nx, H); ctx.lineTo(nx + H, 0); ctx.stroke(); ctx.restore();
+    ctx.fillStyle = "rgba(" + GOLD + ",0.7)"; ctx.font = "italic 16px Merriweather, Georgia, serif";
+    ctx.fillText("null surface", nx + H * 0.55 + 12, H * 0.45);
+    // axes
+    ctx.fillStyle = "rgba(228,190,199,0.55)"; ctx.font = "italic 15px Merriweather, Georgia, serif";
+    ctx.fillText("t", W - 26, 28); ctx.fillText("x", W - 24, H - 16);
+  }
+
+  function worldline(t) {
+    // uniformly accelerated observer: a hyperbola x^2 - t^2 = a^2
+    var ox = W * 0.82, oy = H * 0.5, a = 56;
+    ctx.strokeStyle = "rgba(240,220,225,0.35)"; ctx.lineWidth = 1.3; ctx.beginPath();
+    for (var s = -H; s <= H; s += 4) {
+      var x = ox + Math.sqrt(a * a + s * s) - a, y = oy - s;
+      if (s === -H) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+    // its horizon
+    ctx.strokeStyle = "rgba(240,220,225,0.12)"; ctx.beginPath();
+    ctx.moveTo(ox - a - H, oy + H); ctx.lineTo(ox - a + H, oy - H); ctx.stroke();
+    if (!reduce) {
+      var p = ((t * 0.035) % (H * 1.3)) - H * 0.65;
+      ctx.fillStyle = "#fff"; ctx.beginPath();
+      ctx.arc(ox + Math.sqrt(a * a + p * p) - a, oy - p, 3.2, 0, Math.PI * 2); ctx.fill();
+    }
+  }
+
+  function cone(x, y, len) {
+    ctx.fillStyle = "rgba(" + GOLD + ",0.10)";
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - len, y - len); ctx.lineTo(x + len, y - len); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = "rgba(" + BLUE + ",0.08)";
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - len, y + len); ctx.lineTo(x + len, y + len); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = "rgba(" + GOLD + ",0.85)"; ctx.lineWidth = 1.4; ctx.beginPath();
+    ctx.moveTo(x - len, y - len); ctx.lineTo(x + len, y + len);
+    ctx.moveTo(x + len, y - len); ctx.lineTo(x - len, y + len); ctx.stroke();
+    ctx.fillStyle = "rgba(" + GOLD + ",0.9)"; ctx.font = "13px 'Source Sans 3', Arial, sans-serif";
+    ctx.fillText("future", x - 18, y - len * 0.55); ctx.fillText("past", x - 13, y + len * 0.62);
+    ctx.fillStyle = "#fff"; ctx.beginPath(); ctx.arc(x, y, 3, 0, Math.PI * 2); ctx.fill();
+  }
+
+  function pulse(p, t) {
+    var r = (t - p.t0) * 0.1, a = 1 - r / (Math.max(W, H) * 0.9);
+    if (a <= 0) return false;
+    ctx.fillStyle = "rgba(" + GOLD + "," + (0.06 * a) + ")";
+    ctx.beginPath(); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - r, p.y - r); ctx.lineTo(p.x + r, p.y - r); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = "rgba(" + GOLD + "," + (0.6 * a) + ")"; ctx.lineWidth = 1.6; ctx.beginPath();
+    ctx.moveTo(p.x, p.y); ctx.lineTo(p.x - r, p.y - r); ctx.moveTo(p.x, p.y); ctx.lineTo(p.x + r, p.y - r); ctx.stroke();
+    ctx.fillStyle = "rgba(255,240,200," + a + ")"; ctx.beginPath();
+    ctx.arc(p.x - r, p.y - r, 2.4, 0, Math.PI * 2); ctx.arc(p.x + r, p.y - r, 2.4, 0, Math.PI * 2); ctx.fill();
+    return true;
+  }
+
+  function draw(t) {
+    background(); worldline(t);
+    pulses = pulses.filter(function (p) { return pulse(p, t); });
+    if (pointer) cone(pointer.x, pointer.y, Math.min(150, H * 0.33));
+  }
+
+  function loop(t) {
+    if (t - lastAuto > 2800) { lastAuto = t; pulses.push({ x: W * (0.45 + Math.random() * 0.5), y: H * (0.65 + Math.random() * 0.3), t0: t }); }
+    draw(t); window.requestAnimationFrame(loop);
+  }
+
+  function at(e) { var r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
+  cv.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse") { pointer = at(e); if (reduce) draw(0); } });
+  cv.addEventListener("pointerleave", function () { pointer = null; if (reduce) draw(0); });
+  cv.addEventListener("pointerdown", function (e) {
+    var p = at(e); pulses.push({ x: p.x, y: p.y, t0: performance.now() });
+    if (reduce) { pointer = p; draw(0); }
+  });
+  window.addEventListener("resize", resize);
+  resize();
+  if (reduce) draw(0); else window.requestAnimationFrame(loop);
+})();
+
+</script>
+<script>
+/* Research page: an interactive Penrose (conformal) diagram of flat spacetime,
+   in the radial (t, r) plane. Drag the event to see where its light rays go.
+   Compactified null coordinates: U = arctan(t - r), V = arctan(t + r).
+   Plotted as X = V - U (right) and Y = V + U (up). */
+(function () {
+  "use strict";
+  var cv = document.getElementById("penrose");
+  if (!cv) return;
+  var ctx = cv.getContext("2d");
+  var out = document.getElementById("penroseCoords");
+  var msg = document.getElementById("penroseNote");
+  var HALF = Math.PI / 2;
+  var W, H, s, x0, yc;
+  var ev = { U: Math.atan(0.4 - 0.9), V: Math.atan(0.4 + 0.9) };
+  var dragging = false;
+
+  function resize() {
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = W * dpr; cv.height = H * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    s = Math.min((H - 60) / (2 * Math.PI), (W - 110) / Math.PI);
+    x0 = (W - Math.PI * s) / 2 - 10; yc = H / 2;
+    draw();
+  }
+  function P(U, V) { return [x0 + (V - U) * s, yc - (V + U) * s]; }
+  function fromPixel(x, y) {
+    var d = (x - x0) / s, a = (yc - y) / s;
+    var V = (a + d) / 2, U = (a - d) / 2, e = 0.012;
+    U = Math.max(-HALF + e, Math.min(HALF - e, U));
+    V = Math.max(-HALF + e, Math.min(HALF - e, V));
+    if (V < U + e) { var m = (U + V) / 2; U = m - e / 2; V = m + e / 2; }
+    return { U: U, V: V };
+  }
+  function poly(pts, fill, stroke, w) {
+    ctx.beginPath();
+    pts.forEach(function (p, i) { var q = P(p[0], p[1]); if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]); });
+    if (fill) { ctx.closePath(); ctx.fillStyle = fill; ctx.fill(); }
+    if (stroke) { ctx.strokeStyle = stroke; ctx.lineWidth = w || 1; ctx.stroke(); }
+  }
+  function curve(fn, n, style) {
+    ctx.beginPath();
+    for (var i = 0; i <= n; i++) {
+      var tr = fn(i / n), q = P(Math.atan(tr[0] - tr[1]), Math.atan(tr[0] + tr[1]));
+      if (i) ctx.lineTo(q[0], q[1]); else ctx.moveTo(q[0], q[1]);
+    }
+    ctx.strokeStyle = style; ctx.lineWidth = 1; ctx.stroke();
+  }
+  function label(text, U, V, dx, dy, color, font) {
+    var q = P(U, V); ctx.fillStyle = color || "#F4E7EA";
+    ctx.font = font || "italic 16px Merriweather, Georgia, serif"; ctx.fillText(text, q[0] + dx, q[1] + dy);
+  }
+
+  function draw() {
+    ctx.fillStyle = "#510C1D"; ctx.fillRect(0, 0, W, H);
+    var iP = [HALF, HALF], iM = [-HALF, -HALF], i0 = [-HALF, HALF];
+    poly([iP, i0, iM], "#651227");
+
+    // lines of constant t and constant r
+    [-3, -1.5, -0.6, 0, 0.6, 1.5, 3].forEach(function (t) {
+      curve(function (f) { var r = Math.tan(f * HALF * 0.999); return [t, r]; }, 120, "rgba(230,170,185,0.22)");
+    });
+    [0.4, 1, 2, 5].forEach(function (r) {
+      curve(function (f) { var t = Math.tan((f - 0.5) * Math.PI * 0.999); return [t, r]; }, 160, "rgba(230,170,185,0.22)");
+    });
+
+    // causal future and past of the event
+    var U = ev.U, V = ev.V;
+    poly([[U, V], [U, HALF], iP, [V, V]], "rgba(201,162,39,0.20)");
+    poly([[U, V], [-HALF, V], iM, [U, U]], "rgba(230,125,151,0.16)");
+
+    // boundaries
+    poly([iM, iP], null, "#F4E7EA", 2);                 // r = 0
+    poly([iP, i0], null, "#C9A227", 2.4);               // future null infinity
+    poly([iM, i0], null, "#C9A227", 2.4);               // past null infinity
+
+    // light rays: outgoing ray keeps U, ingoing ray keeps V (and reflects at r = 0)
+    ctx.setLineDash([]);
+    poly([[U, V], [U, HALF]], null, "#F2D27A", 2);
+    poly([[U, V], [V, V], [V, HALF]], null, "#F2D27A", 2);
+    ctx.setLineDash([5, 5]);
+    poly([[U, V], [-HALF, V]], null, "#F09CB1", 1.6);
+    poly([[U, V], [U, U], [-HALF, U]], null, "#F09CB1", 1.6);
+    ctx.setLineDash([]);
+
+    // the event
+    var q = P(U, V);
+    ctx.beginPath(); ctx.arc(q[0], q[1], 9, 0, Math.PI * 2); ctx.fillStyle = "rgba(255,255,255,0.15)"; ctx.fill();
+    ctx.beginPath(); ctx.arc(q[0], q[1], 5, 0, Math.PI * 2); ctx.fillStyle = "#fff"; ctx.fill();
+
+    // labels
+    label("i⁺", HALF, HALF, -6, -12);
+    label("i⁻", -HALF, -HALF, -6, 24);
+    label("i⁰", -HALF, HALF, 10, 6);
+    label("ℐ⁺", 0, HALF, 14, -4, "#E9C766");
+    label("ℐ⁻", -HALF, 0, 14, 16, "#E9C766");
+    label("r = 0", 0.3, 0.3, -46, 0, "#E6C9D0", "14px 'Source Sans 3', Arial, sans-serif");
+
+    var t = (Math.tan(V) + Math.tan(U)) / 2, r = (Math.tan(V) - Math.tan(U)) / 2;
+    if (out) out.textContent = "t = " + t.toFixed(2) + ",  r = " + r.toFixed(2);
+    if (msg) {
+      msg.textContent = r < 0.05
+        ? "The event sits at the origin, r = 0. Both of its future light rays head straight out to future null infinity."
+        : "The ingoing ray reaches r = 0 at t = " + (t + r).toFixed(2) + ", passes through the origin and then travels out to future null infinity, as does the outgoing ray.";
+    }
+  }
+
+  function at(e) { var b = cv.getBoundingClientRect(); return fromPixel(e.clientX - b.left, e.clientY - b.top); }
+  cv.addEventListener("pointerdown", function (e) { dragging = true; cv.setPointerCapture(e.pointerId); ev = at(e); draw(); });
+  cv.addEventListener("pointermove", function (e) { if (dragging) { ev = at(e); draw(); } });
+  cv.addEventListener("pointerup", function () { dragging = false; });
+  cv.addEventListener("keydown", function (e) {
+    var k = { ArrowUp: [0.03, 0.03], ArrowDown: [-0.03, -0.03], ArrowRight: [-0.03, 0.03], ArrowLeft: [0.03, -0.03] }[e.key];
+    if (!k) return; e.preventDefault();
+    var q = P(ev.U + k[0], ev.V + k[1]); ev = fromPixel(q[0], q[1]); draw();
+  });
+  window.addEventListener("resize", resize);
+  resize();
+})();
+
+</script>
+<script>
+/* Publications page: search, topic filter, sorting and BibTeX */
+(function () {
+  "use strict";
+  var list = document.getElementById("pubList");
+  if (!list) return;
+  var items = Array.prototype.slice.call(list.querySelectorAll(".pub"));
+  var q = document.getElementById("pubSearch"), topic = document.getElementById("pubTopic"), sort = document.getElementById("pubSort");
+  var count = document.getElementById("pubCount"), none = document.getElementById("pubNone");
+
+  items.forEach(function (li) {
+    ["ptitle", "authors", "journal"].forEach(function (c) { var el = li.querySelector("." + c); if (el) el.setAttribute("data-orig", el.innerHTML); });
+  });
+  function highlight(el, term) {
+    el.innerHTML = el.getAttribute("data-orig");
+    if (!term) return;
+    var lower = term.toLowerCase(), walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT), nodes = [], n;
+    while ((n = walker.nextNode())) nodes.push(n);
+    nodes.forEach(function (node) {
+      var text = node.nodeValue, i = text.toLowerCase().indexOf(lower);
+      if (i < 0) return;
+      var frag = document.createDocumentFragment(), pos = 0;
+      while (i > -1) {
+        frag.appendChild(document.createTextNode(text.slice(pos, i)));
+        var m = document.createElement("mark"); m.textContent = text.slice(i, i + term.length); frag.appendChild(m);
+        pos = i + term.length; i = text.toLowerCase().indexOf(lower, pos);
+      }
+      frag.appendChild(document.createTextNode(text.slice(pos)));
+      node.parentNode.replaceChild(frag, node);
+    });
+  }
+  function apply() {
+    var term = q.value.trim(), t = term.toLowerCase(), tp = topic.value, shown = 0;
+    items.forEach(function (li) {
+      var ok = (!tp || li.getAttribute("data-topic") === tp) && (!t || li.getAttribute("data-text").indexOf(t) > -1);
+      li.hidden = !ok; if (ok) shown++;
+      ["ptitle", "authors", "journal"].forEach(function (c) { var el = li.querySelector("." + c); if (el) highlight(el, ok ? term : ""); });
+    });
+    var sorted = items.slice().sort(function (a, b) {
+      var d = (+b.getAttribute("data-year")) - (+a.getAttribute("data-year"));
+      return sort.value === "old" ? -d : d;
+    });
+    sorted.forEach(function (li) { list.appendChild(li); });
+    count.textContent = shown === items.length ? items.length + " journal articles" : "Showing " + shown + " of " + items.length + " journal articles";
+    none.hidden = shown !== 0;
+  }
+  [q, topic, sort].forEach(function (el) { el.addEventListener("input", apply); el.addEventListener("change", apply); });
+  var reset = document.getElementById("pubReset");
+  if (reset) reset.addEventListener("click", function () { q.value = ""; topic.value = ""; apply(); q.focus(); });
+
+  // ?topic=... from links on the research page
+  var params = new URLSearchParams((window.location.hash.split("?")[1] || ""));
+  if (params.get("topic")) topic.value = params.get("topic");
+  if (params.get("q")) q.value = params.get("q");
+  apply();
+
+  // BibTeX and plain citations
+  var dlg = document.getElementById("bibDialog"), pre = document.getElementById("bibText");
+  list.addEventListener("click", function (e) {
+    var b = e.target.closest("button"); if (!b) return;
+    var li = b.closest(".pub");
+    if (b.hasAttribute("data-bib")) { pre.textContent = li.getAttribute("data-bibtex"); dlg.showModal(); }
+    if (b.hasAttribute("data-cite")) window.copyText(li.getAttribute("data-cite"), "Citation copied");
+  });
+  document.getElementById("bibCopy").addEventListener("click", function () { window.copyText(pre.textContent, "BibTeX copied"); });
+  document.getElementById("bibClose").addEventListener("click", function () { dlg.close(); });
+})();
+
+</script>
+<script>
+
+(function () {
+  "use strict";
+  var routes = Array.prototype.slice.call(document.querySelectorAll(".route"));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll(".mainnav a"));
+  function parse() {
+    var h = window.location.hash || "#/";
+    if (h.indexOf("#/") !== 0) {               // a plain #anchor, e.g. the skip link
+      return null;
+    }
+    var q = h.split("?"), parts = q[0].slice(2).split("/");
+    return { route: parts[0] || "home", anchor: parts[1] || "", query: q[1] || "" };
+  }
+  function show() {
+    var p = parse();
+    if (!p) {
+      if (routes.some(function (r) { return !r.hidden; })) return;
+      p = { route: "home", anchor: "", query: "" };
+    }
+    var target = null;
+    routes.forEach(function (r) { var on = r.getAttribute("data-route") === p.route; r.hidden = !on; if (on) target = r; });
+    if (!target) { target = document.querySelector('.route[data-route="not-found"]'); target.hidden = false; p.route = "not-found"; }
+    document.title = target.getAttribute("data-title");
+    document.body.classList.toggle("cv-mode", p.route === "cv");
+    navLinks.forEach(function (a) {
+      var href = a.getAttribute("href"), r = href === "#/" ? "home" : href.slice(2).split("/")[0];
+      if (r === p.route) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+    });
+    document.querySelectorAll(".sub-toggle").forEach(function (b) {
+      b.classList.toggle("current", p.route === "group-leader" || p.route === "members");
+    });
+    var nav = document.querySelector(".mainnav"); if (nav) nav.classList.remove("open");
+    if (p.route === "publications" && p.query) {
+      var params = new URLSearchParams(p.query), t = document.getElementById("pubTopic"), s = document.getElementById("pubSearch");
+      t.value = params.get("topic") || ""; s.value = params.get("q") || ""; s.dispatchEvent(new Event("input"));
+    }
+    window.dispatchEvent(new Event("resize"));  // let the canvases size themselves
+    setTimeout(function () { window.dispatchEvent(new Event("scroll")); }, 50);
+    if (p.anchor) {
+      var el = document.getElementById(p.anchor);
+      if (el) { setTimeout(function () { el.scrollIntoView(); }, 0); return; }
+    }
+    window.scrollTo(0, 0);
+  }
+  window.addEventListener("hashchange", show);
+  show();
+})();
+
+</script>
+</body>
+</html>
